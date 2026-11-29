@@ -10507,7 +10507,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "200.169.179.233",
+              "address": "201.51.12.98",
               "port": 443,
               "users": [
                 {
@@ -10538,7 +10538,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "201.51.12.98",
+              "address": "vps3.nemnogogo.com",
               "port": 443,
               "users": [
                 {
@@ -10569,6 +10569,68 @@
         "settings": {
           "vnext": [
             {
+              "address": "201.24.116.192",
+              "port": 443,
+              "users": [
+                {
+                  "id": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "vps3.nemnogogo.com",
+            "allowInsecure": false,
+            "fingerprint": "chrome"
+          },
+          "grpcSettings": {
+            "serviceName": "mobile.api.Event",
+            "multiMode": false
+          }
+        }
+      },
+      {
+        "tag": "world-228",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "200.169.179.233",
+              "port": 443,
+              "users": [
+                {
+                  "id": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "vps3.nemnogogo.com",
+            "allowInsecure": false,
+            "fingerprint": "chrome"
+          },
+          "grpcSettings": {
+            "serviceName": "mobile.api.Event",
+            "multiMode": false
+          }
+        }
+      },
+      {
+        "tag": "world-229",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "212.233.90.78",
               "port": 443,
               "users": [
@@ -10594,38 +10656,7 @@
         }
       },
       {
-        "tag": "world-228",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "leviko-ru0640.shopingggg.ir",
-              "port": 443,
-              "users": [
-                {
-                  "id": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "vps3.nemnogogo.com",
-            "allowInsecure": false,
-            "fingerprint": "firefox"
-          },
-          "grpcSettings": {
-            "serviceName": "mobile.api.Event",
-            "multiMode": false
-          }
-        }
-      },
-      {
-        "tag": "world-229",
+        "tag": "world-230",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -10656,43 +10687,12 @@
         }
       },
       {
-        "tag": "world-230",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "201.24.116.192",
-              "port": 443,
-              "users": [
-                {
-                  "id": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "vps3.nemnogogo.com",
-            "allowInsecure": false,
-            "fingerprint": "chrome"
-          },
-          "grpcSettings": {
-            "serviceName": "mobile.api.Event",
-            "multiMode": false
-          }
-        }
-      },
-      {
         "tag": "world-231",
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "vps3.nemnogogo.com",
+              "address": "leviko-ru0640.shopingggg.ir",
               "port": 443,
               "users": [
                 {
@@ -10723,27 +10723,28 @@
         "settings": {
           "vnext": [
             {
-              "address": "153.51.174.93",
+              "address": "xssite.webredirect.org",
               "port": 443,
               "users": [
                 {
-                  "id": "f4b08bf1-d9bd-4755-aa88-ba922282c608",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "c90395e6-2140-47ad-a54d-9b166729d3ef",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "publicKey": "FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE",
-            "shortId": "9dcf31a09fe98e19",
-            "serverName": "files.digritallol.com",
-            "fingerprint": "chrome",
-            "spiderX": "/"
+          "network": "grpc",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "xssite.webredirect.org",
+            "allowInsecure": false,
+            "fingerprint": "random"
+          },
+          "grpcSettings": {
+            "serviceName": "grpc-ru",
+            "multiMode": false
           }
         }
       },
@@ -10870,7 +10871,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "200.169.179.233",
+              "address": "201.51.12.98",
               "port": 443,
               "users": [
                 {
@@ -10901,7 +10902,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "201.51.12.98",
+              "address": "vps3.nemnogogo.com",
               "port": 443,
               "users": [
                 {
@@ -10932,6 +10933,68 @@
         "settings": {
           "vnext": [
             {
+              "address": "201.24.116.192",
+              "port": 443,
+              "users": [
+                {
+                  "id": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "vps3.nemnogogo.com",
+            "allowInsecure": false,
+            "fingerprint": "chrome"
+          },
+          "grpcSettings": {
+            "serviceName": "mobile.api.Event",
+            "multiMode": false
+          }
+        }
+      },
+      {
+        "tag": "ru-4",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "200.169.179.233",
+              "port": 443,
+              "users": [
+                {
+                  "id": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "vps3.nemnogogo.com",
+            "allowInsecure": false,
+            "fingerprint": "chrome"
+          },
+          "grpcSettings": {
+            "serviceName": "mobile.api.Event",
+            "multiMode": false
+          }
+        }
+      },
+      {
+        "tag": "ru-5",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "212.233.90.78",
               "port": 443,
               "users": [
@@ -10957,38 +11020,7 @@
         }
       },
       {
-        "tag": "ru-4",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "leviko-ru0640.shopingggg.ir",
-              "port": 443,
-              "users": [
-                {
-                  "id": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "vps3.nemnogogo.com",
-            "allowInsecure": false,
-            "fingerprint": "firefox"
-          },
-          "grpcSettings": {
-            "serviceName": "mobile.api.Event",
-            "multiMode": false
-          }
-        }
-      },
-      {
-        "tag": "ru-5",
+        "tag": "ru-6",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -11019,43 +11051,12 @@
         }
       },
       {
-        "tag": "ru-6",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "201.24.116.192",
-              "port": 443,
-              "users": [
-                {
-                  "id": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "vps3.nemnogogo.com",
-            "allowInsecure": false,
-            "fingerprint": "chrome"
-          },
-          "grpcSettings": {
-            "serviceName": "mobile.api.Event",
-            "multiMode": false
-          }
-        }
-      },
-      {
         "tag": "ru-7",
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "vps3.nemnogogo.com",
+              "address": "leviko-ru0640.shopingggg.ir",
               "port": 443,
               "users": [
                 {
@@ -11086,27 +11087,28 @@
         "settings": {
           "vnext": [
             {
-              "address": "153.51.174.93",
+              "address": "xssite.webredirect.org",
               "port": 443,
               "users": [
                 {
-                  "id": "f4b08bf1-d9bd-4755-aa88-ba922282c608",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "c90395e6-2140-47ad-a54d-9b166729d3ef",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "publicKey": "FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE",
-            "shortId": "9dcf31a09fe98e19",
-            "serverName": "files.digritallol.com",
-            "fingerprint": "chrome",
-            "spiderX": "/"
+          "network": "grpc",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "xssite.webredirect.org",
+            "allowInsecure": false,
+            "fingerprint": "random"
+          },
+          "grpcSettings": {
+            "serviceName": "grpc-ru",
+            "multiMode": false
           }
         }
       },
@@ -11233,27 +11235,28 @@
         "settings": {
           "vnext": [
             {
-              "address": "212.233.90.78",
+              "address": "201.51.12.98",
               "port": 443,
               "users": [
                 {
-                  "id": "9548ef84-b54d-41dc-b17c-9da21d52ba82",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "publicKey": "FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ",
-            "shortId": "2c6df23e",
-            "serverName": "birch-ledger.justext.space",
-            "fingerprint": "firefox",
-            "spiderX": "/"
+          "network": "grpc",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "vps3.nemnogogo.com",
+            "allowInsecure": false,
+            "fingerprint": "firefox"
+          },
+          "grpcSettings": {
+            "serviceName": "mobile.api.Event",
+            "multiMode": false
           }
         }
       },
@@ -11263,7 +11266,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "200.169.179.233",
+              "address": "vps3.nemnogogo.com",
               "port": 443,
               "users": [
                 {
@@ -11294,7 +11297,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "201.51.12.98",
+              "address": "201.24.116.192",
               "port": 443,
               "users": [
                 {
@@ -11311,7 +11314,7 @@
           "tlsSettings": {
             "serverName": "vps3.nemnogogo.com",
             "allowInsecure": false,
-            "fingerprint": "firefox"
+            "fingerprint": "chrome"
           },
           "grpcSettings": {
             "serviceName": "mobile.api.Event",
@@ -11325,7 +11328,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "leviko-ru0640.shopingggg.ir",
+              "address": "200.169.179.233",
               "port": 443,
               "users": [
                 {
@@ -11342,7 +11345,7 @@
           "tlsSettings": {
             "serverName": "vps3.nemnogogo.com",
             "allowInsecure": false,
-            "fingerprint": "firefox"
+            "fingerprint": "chrome"
           },
           "grpcSettings": {
             "serviceName": "mobile.api.Event",
@@ -11352,6 +11355,36 @@
       },
       {
         "tag": "ru-fast-5",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "212.233.90.78",
+              "port": 443,
+              "users": [
+                {
+                  "id": "9548ef84-b54d-41dc-b17c-9da21d52ba82",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "publicKey": "FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ",
+            "shortId": "2c6df23e",
+            "serverName": "birch-ledger.justext.space",
+            "fingerprint": "firefox",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "ru-fast-6",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -11377,37 +11410,6 @@
           },
           "grpcSettings": {
             "serviceName": "v3-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com",
-            "multiMode": false
-          }
-        }
-      },
-      {
-        "tag": "ru-fast-6",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "201.24.116.192",
-              "port": 443,
-              "users": [
-                {
-                  "id": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "vps3.nemnogogo.com",
-            "allowInsecure": false,
-            "fingerprint": "chrome"
-          },
-          "grpcSettings": {
-            "serviceName": "mobile.api.Event",
             "multiMode": false
           }
         }
@@ -11504,7 +11506,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "200.169.179.233",
+              "address": "201.51.12.98",
               "port": 443,
               "users": [
                 {
@@ -11535,7 +11537,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "201.51.12.98",
+              "address": "200.169.179.233",
               "port": 443,
               "users": [
                 {
@@ -11552,7 +11554,7 @@
           "tlsSettings": {
             "serverName": "vps3.nemnogogo.com",
             "allowInsecure": false,
-            "fingerprint": "firefox"
+            "fingerprint": "chrome"
           },
           "grpcSettings": {
             "serviceName": "mobile.api.Event",
@@ -11566,37 +11568,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "212.233.90.78",
-              "port": 443,
-              "users": [
-                {
-                  "id": "9548ef84-b54d-41dc-b17c-9da21d52ba82",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "publicKey": "FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ",
-            "shortId": "2c6df23e",
-            "serverName": "birch-ledger.justext.space",
-            "fingerprint": "firefox",
-            "spiderX": "/"
-          }
-        }
-      },
-      {
-        "tag": "ru-game-4",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "leviko-ru0640.shopingggg.ir",
+              "address": "vps3.nemnogogo.com",
               "port": 443,
               "users": [
                 {
@@ -11622,7 +11594,7 @@
         }
       },
       {
-        "tag": "ru-game-5",
+        "tag": "ru-game-4",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -11648,6 +11620,37 @@
           },
           "grpcSettings": {
             "serviceName": "v3-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com",
+            "multiMode": false
+          }
+        }
+      },
+      {
+        "tag": "ru-game-5",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "leviko-ru0640.shopingggg.ir",
+              "port": 443,
+              "users": [
+                {
+                  "id": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "vps3.nemnogogo.com",
+            "allowInsecure": false,
+            "fingerprint": "firefox"
+          },
+          "grpcSettings": {
+            "serviceName": "mobile.api.Event",
             "multiMode": false
           }
         }
@@ -11744,7 +11747,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "200.169.179.233",
+              "address": "201.51.12.98",
               "port": 443,
               "users": [
                 {
@@ -11841,7 +11844,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "201.51.12.98",
+              "address": "vps3.nemnogogo.com",
               "port": 443,
               "users": [
                 {
@@ -11938,27 +11941,28 @@
         "settings": {
           "vnext": [
             {
-              "address": "212.233.90.78",
+              "address": "201.24.116.192",
               "port": 443,
               "users": [
                 {
-                  "id": "9548ef84-b54d-41dc-b17c-9da21d52ba82",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "publicKey": "FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ",
-            "shortId": "2c6df23e",
-            "serverName": "birch-ledger.justext.space",
-            "fingerprint": "firefox",
-            "spiderX": "/"
+          "network": "grpc",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "vps3.nemnogogo.com",
+            "allowInsecure": false,
+            "fingerprint": "chrome"
+          },
+          "grpcSettings": {
+            "serviceName": "mobile.api.Event",
+            "multiMode": false
           }
         }
       },
@@ -12034,7 +12038,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "leviko-ru0640.shopingggg.ir",
+              "address": "200.169.179.233",
               "port": 443,
               "users": [
                 {
@@ -12051,7 +12055,7 @@
           "tlsSettings": {
             "serverName": "vps3.nemnogogo.com",
             "allowInsecure": false,
-            "fingerprint": "firefox"
+            "fingerprint": "chrome"
           },
           "grpcSettings": {
             "serviceName": "mobile.api.Event",
@@ -12088,6 +12092,102 @@
   },
   {
     "remarks": "XetsiwVPN · 🇷🇺 РОССИЯ — СЕРВЕР 5",
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "1.1.1.1",
+        "8.8.8.8"
+      ]
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ]
+        }
+      },
+      {
+        "tag": "http",
+        "listen": "127.0.0.1",
+        "port": 10809,
+        "protocol": "http",
+        "settings": {}
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "212.233.90.78",
+              "port": 443,
+              "users": [
+                {
+                  "id": "9548ef84-b54d-41dc-b17c-9da21d52ba82",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "publicKey": "FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ",
+            "shortId": "2c6df23e",
+            "serverName": "birch-ledger.justext.space",
+            "fingerprint": "firefox",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom",
+        "settings": {}
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "geoip:private"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks",
+            "http"
+          ],
+          "outboundTag": "proxy"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "XetsiwVPN · 🇷🇺 РОССИЯ — СЕРВЕР 6",
     "log": {
       "loglevel": "warning"
     },
@@ -12184,103 +12284,6 @@
     }
   },
   {
-    "remarks": "XetsiwVPN · 🇷🇺 РОССИЯ — СЕРВЕР 6",
-    "log": {
-      "loglevel": "warning"
-    },
-    "dns": {
-      "servers": [
-        "1.1.1.1",
-        "8.8.8.8"
-      ]
-    },
-    "inbounds": [
-      {
-        "tag": "socks",
-        "listen": "127.0.0.1",
-        "port": 10808,
-        "protocol": "socks",
-        "settings": {
-          "auth": "noauth",
-          "udp": true
-        },
-        "sniffing": {
-          "enabled": true,
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ]
-        }
-      },
-      {
-        "tag": "http",
-        "listen": "127.0.0.1",
-        "port": 10809,
-        "protocol": "http",
-        "settings": {}
-      }
-    ],
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "201.24.116.192",
-              "port": 443,
-              "users": [
-                {
-                  "id": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "vps3.nemnogogo.com",
-            "allowInsecure": false,
-            "fingerprint": "chrome"
-          },
-          "grpcSettings": {
-            "serviceName": "mobile.api.Event",
-            "multiMode": false
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom",
-        "settings": {}
-      }
-    ],
-    "routing": {
-      "domainStrategy": "AsIs",
-      "rules": [
-        {
-          "type": "field",
-          "ip": [
-            "geoip:private"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "inboundTag": [
-            "socks",
-            "http"
-          ],
-          "outboundTag": "proxy"
-        }
-      ]
-    }
-  },
-  {
     "remarks": "XetsiwVPN · 🇷🇺 РОССИЯ — СЕРВЕР 7",
     "log": {
       "loglevel": "warning"
@@ -12325,7 +12328,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "vps3.nemnogogo.com",
+              "address": "leviko-ru0640.shopingggg.ir",
               "port": 443,
               "users": [
                 {
@@ -12422,27 +12425,28 @@
         "settings": {
           "vnext": [
             {
-              "address": "153.51.174.93",
+              "address": "xssite.webredirect.org",
               "port": 443,
               "users": [
                 {
-                  "id": "f4b08bf1-d9bd-4755-aa88-ba922282c608",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "c90395e6-2140-47ad-a54d-9b166729d3ef",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "publicKey": "FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE",
-            "shortId": "9dcf31a09fe98e19",
-            "serverName": "files.digritallol.com",
-            "fingerprint": "chrome",
-            "spiderX": "/"
+          "network": "grpc",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "xssite.webredirect.org",
+            "allowInsecure": false,
+            "fingerprint": "random"
+          },
+          "grpcSettings": {
+            "serviceName": "grpc-ru",
+            "multiMode": false
           }
         }
       },
@@ -12615,7 +12619,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "200.169.179.233",
+              "address": "201.51.12.98",
               "port": 443,
               "users": [
                 {
@@ -12717,7 +12721,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "201.51.12.98",
+              "address": "vps3.nemnogogo.com",
               "port": 443,
               "users": [
                 {
