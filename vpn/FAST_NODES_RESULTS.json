@@ -351,76 +351,76 @@
     "RU": {
       "tested": 420,
       "country_verified": 10,
-      "wrong_country": 129,
+      "wrong_country": 76,
       "retained_old_nodes": false,
       "selected": [
         {
-          "server": "201.24.116.192:443",
-          "http_ms": 553,
-          "jitter_ms": 346,
+          "server": "201.51.12.98:443",
+          "http_ms": 680,
+          "jitter_ms": 383,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
-          "server": "201.51.12.98:443",
-          "http_ms": 562,
-          "jitter_ms": 352,
+          "server": "201.24.116.192:443",
+          "http_ms": 682,
+          "jitter_ms": 469,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
           "server": "200.169.179.233:443",
-          "http_ms": 570,
-          "jitter_ms": 345,
+          "http_ms": 696,
+          "jitter_ms": 420,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
           "server": "vps3.nemnogogo.com:443",
-          "http_ms": 580,
-          "jitter_ms": 389,
+          "http_ms": 718,
+          "jitter_ms": 456,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
           "server": "xssite.webredirect.org:443",
-          "http_ms": 650,
-          "jitter_ms": 447,
-          "success_rate": 1.0,
-          "exit": "RU"
-        },
-        {
-          "server": "leviko-ru0640.shopingggg.ir:443",
-          "http_ms": 676,
-          "jitter_ms": 461,
+          "http_ms": 734,
+          "jitter_ms": 497,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
           "server": "201.34.129.176:8443",
-          "http_ms": 687,
-          "jitter_ms": 496,
+          "http_ms": 784,
+          "jitter_ms": 561,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
           "server": "201.34.129.176:443",
-          "http_ms": 696,
-          "jitter_ms": 486,
-          "success_rate": 1.0,
-          "exit": "RU"
-        },
-        {
-          "server": "xsru2.freeddns.org:443",
-          "http_ms": 855,
-          "jitter_ms": 36,
+          "http_ms": 778,
+          "jitter_ms": 625,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
           "server": "147.45.175.81:443",
-          "http_ms": 775,
-          "jitter_ms": 0,
+          "http_ms": 942,
+          "jitter_ms": 38,
+          "success_rate": 1.0,
+          "exit": "RU"
+        },
+        {
+          "server": "leviko-ru0640.shopingggg.ir:443",
+          "http_ms": 817,
+          "jitter_ms": 782,
+          "success_rate": 1.0,
+          "exit": "RU"
+        },
+        {
+          "server": "xsru2.freeddns.org:443",
+          "http_ms": 1074,
+          "jitter_ms": 90,
           "success_rate": 1.0,
           "exit": "RU"
         }
@@ -1749,5 +1749,6 @@
         }
       ]
     }
-  }
+  },
+  "ru_updated_utc": "2026-11-30T14:23:45Z"
 }
