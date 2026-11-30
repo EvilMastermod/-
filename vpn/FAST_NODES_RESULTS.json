@@ -349,64 +349,92 @@
       ]
     },
     "RU": {
-      "tested": 359,
-      "country_verified": 8,
-      "wrong_country": 97,
+      "tested": 383,
+      "country_verified": 12,
+      "wrong_country": 113,
       "retained_old_nodes": false,
       "selected": [
         {
-          "server": "212.233.90.78:443",
-          "http_ms": 638,
-          "jitter_ms": 28,
+          "server": "200.169.179.233:443",
+          "http_ms": 537,
+          "jitter_ms": 352,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
-          "server": "vps3.nemnogogo.com:443",
-          "http_ms": 606,
-          "jitter_ms": 427,
+          "server": "212.233.90.78:443",
+          "http_ms": 622,
+          "jitter_ms": 65,
+          "success_rate": 1.0,
+          "exit": "RU"
+        },
+        {
+          "server": "app-ss-95.deep-aispb-analytics.com:443",
+          "http_ms": 642,
+          "jitter_ms": 23,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
           "server": "201.51.12.98:443",
-          "http_ms": 633,
-          "jitter_ms": 344,
+          "http_ms": 592,
+          "jitter_ms": 266,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
-          "server": "200.169.179.233:443",
-          "http_ms": 642,
-          "jitter_ms": 350,
+          "server": "vps3.nemnogogo.com:443",
+          "http_ms": 588,
+          "jitter_ms": 311,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
-          "server": "201.34.129.176:443",
-          "http_ms": 724,
-          "jitter_ms": 501,
+          "server": "159.194.229.179:443",
+          "http_ms": 729,
+          "jitter_ms": 26,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
           "server": "leviko-ru0640.shopingggg.ir:443",
-          "http_ms": 731,
-          "jitter_ms": 554,
+          "http_ms": 652,
+          "jitter_ms": 589,
+          "success_rate": 1.0,
+          "exit": "RU"
+        },
+        {
+          "server": "201.34.129.176:443",
+          "http_ms": 693,
+          "jitter_ms": 560,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
           "server": "201.34.129.176:8443",
-          "http_ms": 748,
-          "jitter_ms": 519,
+          "http_ms": 708,
+          "jitter_ms": 551,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
           "server": "xssite.webredirect.org:443",
-          "http_ms": 924,
-          "jitter_ms": 457,
+          "http_ms": 909,
+          "jitter_ms": 472,
+          "success_rate": 1.0,
+          "exit": "RU"
+        },
+        {
+          "server": "147.45.175.81:443",
+          "http_ms": 1066,
+          "jitter_ms": 7,
+          "success_rate": 1.0,
+          "exit": "RU"
+        },
+        {
+          "server": "xsru2.freeddns.org:443",
+          "http_ms": 1344,
+          "jitter_ms": 174,
           "success_rate": 1.0,
           "exit": "RU"
         }
@@ -1686,5 +1714,6 @@
         }
       ]
     }
-  }
+  },
+  "ru_updated_utc": "2026-11-30T00:45:13Z"
 }
