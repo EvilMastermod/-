@@ -349,63 +349,63 @@
       ]
     },
     "RU": {
-      "tested": 386,
-      "country_verified": 8,
-      "wrong_country": 91,
+      "tested": 383,
+      "country_verified": 9,
+      "wrong_country": 100,
       "retained_old_nodes": false,
       "selected": [
         {
-          "server": "200.169.179.233:443",
-          "http_ms": 720,
-          "jitter_ms": 422,
-          "success_rate": 1.0,
-          "exit": "RU"
-        },
-        {
-          "server": "201.51.12.98:443",
-          "http_ms": 708,
-          "jitter_ms": 491,
+          "server": "212.233.90.78:443",
+          "http_ms": 596,
+          "jitter_ms": 17,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
           "server": "201.24.116.192:443",
-          "http_ms": 734,
-          "jitter_ms": 445,
+          "http_ms": 560,
+          "jitter_ms": 282,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
           "server": "vps3.nemnogogo.com:443",
-          "http_ms": 716,
-          "jitter_ms": 536,
+          "http_ms": 588,
+          "jitter_ms": 438,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
-          "server": "xssite.webredirect.org:443",
-          "http_ms": 762,
+          "server": "xsru1.ddnsfree.com:443",
+          "http_ms": 956,
+          "jitter_ms": 618,
+          "success_rate": 1.0,
+          "exit": "RU"
+        },
+        {
+          "server": "200.169.179.233:443",
+          "http_ms": 709,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "RU"
         },
         {
-          "server": "212.233.90.78:443",
-          "http_ms": 771,
+          "server": "201.51.12.98:443",
+          "http_ms": 741,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "RU"
         },
         {
-          "server": "178.20.208.174:443",
-          "http_ms": 850,
+          "server": "147.45.175.81:443",
+          "http_ms": 1038,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "RU"
         },
         {
-          "server": "api.troyinc.tech:443",
-          "http_ms": 1590,
+          "server": "xsru2.freeddns.org:443",
+          "http_ms": 1117,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "RU"
@@ -2309,5 +2309,6 @@
         }
       ]
     }
-  }
+  },
+  "ru_updated_utc": "2026-12-04T22:44:16Z"
 }
