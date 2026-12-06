@@ -1,426 +1,398 @@
 {
   "version": "2.0",
   "verified_from": "GitHub Actions runner, not user's device/network",
-  "checked_utc": "2026-12-05T20:26:06Z",
+  "checked_utc": "2026-12-06T07:27:02Z",
   "limitations": "HTTP response time is not ICMP ping and cannot predict game ping",
   "countries": {
     "US": {
       "tested": 185,
-      "country_verified": 59,
-      "wrong_country": 5,
+      "country_verified": 73,
+      "wrong_country": 7,
       "retained_old_nodes": false,
       "selected": [
         {
-          "server": "15.204.97.219:23576",
-          "http_ms": 152,
-          "jitter_ms": 175,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "104.20.0.89:2053",
-          "http_ms": 202,
-          "jitter_ms": 149,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "188.114.98.0:443",
-          "http_ms": 199,
-          "jitter_ms": 188,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "18.144.176.31:443",
-          "http_ms": 233,
-          "jitter_ms": 186,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "148.135.86.162:10000",
-          "http_ms": 238,
-          "jitter_ms": 171,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "192.255.149.219:443",
-          "http_ms": 245,
-          "jitter_ms": 190,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "172.96.192.167:8443",
-          "http_ms": 244,
-          "jitter_ms": 199,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "38.145.220.193:443",
-          "http_ms": 258,
-          "jitter_ms": 156,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "186.241.113.196:24605",
-          "http_ms": 255,
-          "jitter_ms": 186,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "67.209.184.133:443",
-          "http_ms": 262,
-          "jitter_ms": 201,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "209.50.50.174:443",
-          "http_ms": 280,
-          "jitter_ms": 129,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "144.34.171.49:443",
-          "http_ms": 306,
-          "jitter_ms": 139,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "38.128.66.32:52014",
-          "http_ms": 318,
-          "jitter_ms": 107,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "185.95.231.156:443",
-          "http_ms": 350,
-          "jitter_ms": 85,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
           "server": "47.253.226.114:443",
-          "http_ms": 342,
-          "jitter_ms": 126,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "216.227.161.95:7443",
-          "http_ms": 344,
-          "jitter_ms": 143,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "159.89.87.21:28190",
-          "http_ms": 368,
-          "jitter_ms": 99,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "74.208.55.79:2053",
-          "http_ms": 364,
-          "jitter_ms": 140,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "xray2-direct-mci1-fs-ce.freesocks.work:443",
-          "http_ms": 362,
-          "jitter_ms": 149,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "xray1-direct-mci1-fs-ce.freesocks.work:443",
-          "http_ms": 366,
-          "jitter_ms": 147,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "67.220.73.204:18662",
-          "http_ms": 394,
-          "jitter_ms": 38,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "169.40.42.231:443",
-          "http_ms": 432,
-          "jitter_ms": 9,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "2.24.124.64:443",
-          "http_ms": 410,
-          "jitter_ms": 137,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "piracy-android.video-streams.org:443",
-          "http_ms": 415,
-          "jitter_ms": 134,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "ghosts-spasm.quick-cdn.net:443",
-          "http_ms": 442,
-          "jitter_ms": 35,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "169.40.42.163:443",
-          "http_ms": 449,
-          "jitter_ms": 86,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "38.91.101.196:52014",
-          "http_ms": 470,
-          "jitter_ms": 62,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "38.91.106.247:52014",
-          "http_ms": 442,
-          "jitter_ms": 182,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "38.121.43.108:52014",
-          "http_ms": 452,
-          "jitter_ms": 171,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "38.121.43.102:52014",
-          "http_ms": 452,
-          "jitter_ms": 177,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "grimness-backlogs.cdn-content.com:443",
-          "http_ms": 464,
+          "http_ms": 116,
           "jitter_ms": 135,
           "success_rate": 1.0,
           "exit": "US"
         },
         {
-          "server": "38.83.114.83:52014",
-          "http_ms": 455,
-          "jitter_ms": 178,
+          "server": "185.95.231.156:443",
+          "http_ms": 129,
+          "jitter_ms": 114,
           "success_rate": 1.0,
           "exit": "US"
         },
         {
-          "server": "bounded-crammed.video-streams.org:443",
-          "http_ms": 472,
-          "jitter_ms": 183,
+          "server": "159.89.87.21:28190",
+          "http_ms": 139,
+          "jitter_ms": 88,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "172.96.164.66:443",
+          "http_ms": 146,
+          "jitter_ms": 112,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "169.40.42.90:443",
+          "http_ms": 165,
+          "jitter_ms": 112,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "169.40.42.74:443",
+          "http_ms": 171,
+          "jitter_ms": 114,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "45.144.112.55:443",
+          "http_ms": 194,
+          "jitter_ms": 59,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "67.220.73.204:18662",
+          "http_ms": 181,
+          "jitter_ms": 126,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "209.50.50.174:443",
+          "http_ms": 186,
+          "jitter_ms": 119,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "2.24.124.64:443",
+          "http_ms": 188,
+          "jitter_ms": 114,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "38.128.66.32:52014",
+          "http_ms": 202,
+          "jitter_ms": 116,
           "success_rate": 1.0,
           "exit": "US"
         },
         {
           "server": "149.40.57.135:52014",
-          "http_ms": 500,
-          "jitter_ms": 100,
+          "http_ms": 215,
+          "jitter_ms": 132,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "38.91.101.196:52014",
+          "http_ms": 232,
+          "jitter_ms": 85,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "38.91.101.135:52014",
+          "http_ms": 220,
+          "jitter_ms": 163,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "38.91.106.247:52014",
+          "http_ms": 228,
+          "jitter_ms": 176,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "67.220.73.204:16016",
+          "http_ms": 253,
+          "jitter_ms": 88,
           "success_rate": 1.0,
           "exit": "US"
         },
         {
           "server": "207.244.243.12:443",
-          "http_ms": 550,
-          "jitter_ms": 30,
+          "http_ms": 258,
+          "jitter_ms": 119,
           "success_rate": 1.0,
           "exit": "US"
         },
         {
-          "server": "5.34.178.120:443",
-          "http_ms": 590,
-          "jitter_ms": 97,
+          "server": "xray2-direct-mci1-fs-ce.freesocks.work:443",
+          "http_ms": 278,
+          "jitter_ms": 145,
           "success_rate": 1.0,
           "exit": "US"
         },
         {
-          "server": "179.254.94.184:443",
-          "http_ms": 661,
-          "jitter_ms": 130,
+          "server": "xray1-direct-mci1-fs-ce.freesocks.work:443",
+          "http_ms": 280,
+          "jitter_ms": 141,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "bounded-crammed.video-streams.org:443",
+          "http_ms": 313,
+          "jitter_ms": 102,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "piracy-android.video-streams.org:443",
+          "http_ms": 314,
+          "jitter_ms": 115,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "grimness-backlogs.cdn-content.com:443",
+          "http_ms": 330,
+          "jitter_ms": 94,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "38.121.43.108:52014",
+          "http_ms": 326,
+          "jitter_ms": 155,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "38.121.43.102:52014",
+          "http_ms": 328,
+          "jitter_ms": 154,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "38.83.114.83:52014",
+          "http_ms": 333,
+          "jitter_ms": 150,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "ghosts-spasm.quick-cdn.net:443",
+          "http_ms": 350,
+          "jitter_ms": 108,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "74.208.55.79:2053",
+          "http_ms": 331,
+          "jitter_ms": 274,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "38.145.220.193:443",
+          "http_ms": 355,
+          "jitter_ms": 184,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "www.speedtest.net:443",
+          "http_ms": 374,
+          "jitter_ms": 173,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "172.96.192.167:8443",
+          "http_ms": 375,
+          "jitter_ms": 176,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "67.209.184.133:443",
+          "http_ms": 378,
+          "jitter_ms": 193,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "192.255.149.219:443",
+          "http_ms": 383,
+          "jitter_ms": 186,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "18.144.176.31:443",
+          "http_ms": 412,
+          "jitter_ms": 172,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "186.241.113.196:24605",
+          "http_ms": 416,
+          "jitter_ms": 176,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "15.204.97.219:23576",
+          "http_ms": 419,
+          "jitter_ms": 212,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "148.135.86.162:10000",
+          "http_ms": 414,
+          "jitter_ms": 273,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "216.227.161.95:7443",
+          "http_ms": 400,
+          "jitter_ms": 371,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "188.114.98.0:443",
+          "http_ms": 461,
+          "jitter_ms": 150,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "144.34.171.49:443",
+          "http_ms": 465,
+          "jitter_ms": 136,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "104.20.0.89:2053",
+          "http_ms": 568,
+          "jitter_ms": 43,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "cdn.crackerbinam.org:2083",
+          "http_ms": 610,
+          "jitter_ms": 157,
           "success_rate": 1.0,
           "exit": "US"
         },
         {
           "server": "usaamirusa.crackerbinam.org:32498",
-          "http_ms": 914,
-          "jitter_ms": 45,
+          "http_ms": 836,
+          "jitter_ms": 1,
           "success_rate": 1.0,
           "exit": "US"
         },
         {
-          "server": "47.251.108.158:443",
-          "http_ms": 1336,
-          "jitter_ms": 449,
+          "server": "144.225.6.25:443",
+          "http_ms": 876,
+          "jitter_ms": 201,
           "success_rate": 1.0,
           "exit": "US"
         },
         {
-          "server": "162.35.101.177:443",
-          "http_ms": 1359,
-          "jitter_ms": 1346,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "fr-free.fastestrelay.com:443",
-          "http_ms": 1629,
-          "jitter_ms": 522,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "205.186.112.19:443",
-          "http_ms": 1766,
-          "jitter_ms": 402,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "13.141.51.2:443",
-          "http_ms": 2312,
-          "jitter_ms": 427,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "179.254.115.111:443",
-          "http_ms": 2343,
-          "jitter_ms": 482,
-          "success_rate": 1.0,
-          "exit": "US"
-        },
-        {
-          "server": "196.245.52.187:443",
-          "http_ms": 2390,
-          "jitter_ms": 605,
+          "server": "5.34.178.120:443",
+          "http_ms": 724,
+          "jitter_ms": 869,
           "success_rate": 1.0,
           "exit": "US"
         },
         {
           "server": "167.17.70.66:443",
-          "http_ms": 2158,
-          "jitter_ms": 1714,
+          "http_ms": 982,
+          "jitter_ms": 99,
           "success_rate": 1.0,
           "exit": "US"
         },
         {
-          "server": "91.238.123.9:443",
-          "http_ms": 2868,
-          "jitter_ms": 399,
+          "server": "fr-free.fastestrelay.com:443",
+          "http_ms": 1045,
+          "jitter_ms": 44,
           "success_rate": 1.0,
           "exit": "US"
         },
         {
-          "server": "217.69.174.175:443",
-          "http_ms": 2744,
-          "jitter_ms": 1129,
+          "server": "199.181.197.99:443",
+          "http_ms": 1050,
+          "jitter_ms": 53,
+          "success_rate": 1.0,
+          "exit": "US"
+        },
+        {
+          "server": "47.251.95.178:443",
+          "http_ms": 1098,
+          "jitter_ms": 230,
           "success_rate": 1.0,
           "exit": "US"
         }
       ]
     },
     "RU": {
-      "tested": 375,
-      "country_verified": 10,
-      "wrong_country": 99,
+      "tested": 340,
+      "country_verified": 6,
+      "wrong_country": 92,
       "retained_old_nodes": false,
       "selected": [
         {
+          "server": "201.51.12.98:443",
+          "http_ms": 545,
+          "jitter_ms": 342,
+          "success_rate": 1.0,
+          "exit": "RU"
+        },
+        {
           "server": "201.24.116.192:443",
-          "http_ms": 542,
-          "jitter_ms": 348,
+          "http_ms": 551,
+          "jitter_ms": 346,
+          "success_rate": 1.0,
+          "exit": "RU"
+        },
+        {
+          "server": "138.16.240.59:12443",
+          "http_ms": 642,
+          "jitter_ms": 4,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
           "server": "200.169.179.233:443",
-          "http_ms": 544,
-          "jitter_ms": 359,
+          "http_ms": 559,
+          "jitter_ms": 356,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
           "server": "vps3.nemnogogo.com:443",
-          "http_ms": 547,
-          "jitter_ms": 368,
-          "success_rate": 1.0,
-          "exit": "RU"
-        },
-        {
-          "server": "201.51.12.98:443",
-          "http_ms": 575,
-          "jitter_ms": 266,
+          "http_ms": 590,
+          "jitter_ms": 341,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
           "server": "176.57.215.54:37508",
-          "http_ms": 686,
-          "jitter_ms": 508,
-          "success_rate": 1.0,
-          "exit": "RU"
-        },
-        {
-          "server": "155.212.190.83:443",
-          "http_ms": 766,
-          "jitter_ms": 275,
-          "success_rate": 1.0,
-          "exit": "RU"
-        },
-        {
-          "server": "xssite.webredirect.org:443",
-          "http_ms": 858,
-          "jitter_ms": 392,
-          "success_rate": 1.0,
-          "exit": "RU"
-        },
-        {
-          "server": "xsru1.ddnsfree.com:443",
-          "http_ms": 900,
-          "jitter_ms": 498,
-          "success_rate": 1.0,
-          "exit": "RU"
-        },
-        {
-          "server": "147.45.175.81:443",
-          "http_ms": 1034,
-          "jitter_ms": 7,
-          "success_rate": 1.0,
-          "exit": "RU"
-        },
-        {
-          "server": "xsru2.freeddns.org:443",
-          "http_ms": 1354,
-          "jitter_ms": 6,
+          "http_ms": 668,
+          "jitter_ms": 503,
           "success_rate": 1.0,
           "exit": "RU"
         }
@@ -428,272 +400,272 @@
     },
     "DE": {
       "tested": 135,
-      "country_verified": 48,
-      "wrong_country": 12,
+      "country_verified": 50,
+      "wrong_country": 17,
       "retained_old_nodes": false,
       "selected": [
         {
-          "server": "37.46.199.138:443",
-          "http_ms": 617,
-          "jitter_ms": 52,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "109.106.15.99:443",
-          "http_ms": 628,
-          "jitter_ms": 59,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "152.53.236.22:443",
-          "http_ms": 648,
-          "jitter_ms": 32,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
           "server": "201.4.100.9:443",
-          "http_ms": 636,
-          "jitter_ms": 85,
+          "http_ms": 402,
+          "jitter_ms": 39,
           "success_rate": 1.0,
           "exit": "DE"
         },
         {
-          "server": "111.235.151.68:9443",
-          "http_ms": 653,
-          "jitter_ms": 68,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "152.53.182.222:8443",
-          "http_ms": 674,
-          "jitter_ms": 6,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "jdwadgw.cvewfjg.shop:443",
-          "http_ms": 688,
-          "jitter_ms": 23,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "jdwacdi.cvewfjg.shop:443",
-          "http_ms": 700,
-          "jitter_ms": 16,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "82.118.19.153:443",
-          "http_ms": 728,
-          "jitter_ms": 54,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "191.217.215.228:2096",
-          "http_ms": 820,
-          "jitter_ms": 37,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "179.254.166.8:443",
-          "http_ms": 720,
-          "jitter_ms": 521,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "c2a3fcg.de27.hopnode.icu:443",
-          "http_ms": 750,
-          "jitter_ms": 653,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "13.141.36.63:443",
-          "http_ms": 926,
-          "jitter_ms": 72,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "91.107.185.86:16893",
-          "http_ms": 956,
-          "jitter_ms": 9,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "46.62.152.237:8009",
-          "http_ms": 974,
-          "jitter_ms": 37,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "94.247.142.218:2087",
-          "http_ms": 1132,
-          "jitter_ms": 21,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "89.116.161.228:2087",
-          "http_ms": 1125,
-          "jitter_ms": 54,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "159.246.55.98:2087",
-          "http_ms": 1156,
-          "jitter_ms": 32,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "195.206.235.72:443",
-          "http_ms": 1178,
-          "jitter_ms": 211,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "104.16.241.99:2087",
-          "http_ms": 1220,
-          "jitter_ms": 82,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "vpn.parsvisit.org:2087",
-          "http_ms": 1224,
-          "jitter_ms": 157,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "196.196.204.137:443",
-          "http_ms": 1280,
-          "jitter_ms": 463,
+          "server": "144.31.125.60:443",
+          "http_ms": 424,
+          "jitter_ms": 25,
           "success_rate": 1.0,
           "exit": "DE"
         },
         {
           "server": "45.145.56.45:443",
-          "http_ms": 1060,
-          "jitter_ms": 1383,
+          "http_ms": 382,
+          "jitter_ms": 266,
           "success_rate": 1.0,
           "exit": "DE"
         },
         {
-          "server": "static.237.152.62.46.clients.your-server.de:8009",
-          "http_ms": 1428,
-          "jitter_ms": 439,
+          "server": "31.43.179.0:443",
+          "http_ms": 444,
+          "jitter_ms": 45,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "152.53.236.22:443",
+          "http_ms": 450,
+          "jitter_ms": 21,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "152.53.182.222:8443",
+          "http_ms": 460,
+          "jitter_ms": 14,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "jdwadgw.cvewfjg.shop:443",
+          "http_ms": 468,
+          "jitter_ms": 41,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "185.246.223.36:8443",
+          "http_ms": 471,
+          "jitter_ms": 44,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "185.18.250.2:443",
+          "http_ms": 470,
+          "jitter_ms": 52,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "188.114.96.9:443",
+          "http_ms": 475,
+          "jitter_ms": 50,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "195.206.235.72:443",
+          "http_ms": 486,
+          "jitter_ms": 32,
           "success_rate": 1.0,
           "exit": "DE"
         },
         {
           "server": "de1.0a0.uk:443",
-          "http_ms": 1624,
-          "jitter_ms": 143,
+          "http_ms": 487,
+          "jitter_ms": 30,
           "success_rate": 1.0,
           "exit": "DE"
         },
         {
-          "server": "201.8.71.251:443",
-          "http_ms": 1577,
-          "jitter_ms": 386,
+          "server": "jdwacdi.cvewfjg.shop:443",
+          "http_ms": 491,
+          "jitter_ms": 22,
           "success_rate": 1.0,
           "exit": "DE"
         },
         {
-          "server": "82.39.171.12:443",
-          "http_ms": 1571,
-          "jitter_ms": 1224,
+          "server": "154.197.64.252:443",
+          "http_ms": 482,
+          "jitter_ms": 85,
           "success_rate": 1.0,
           "exit": "DE"
         },
         {
-          "server": "153.56.229.218:443",
-          "http_ms": 1903,
-          "jitter_ms": 108,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "c3c488t.de27.hopnode.icu:443",
-          "http_ms": 1611,
-          "jitter_ms": 1294,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "71b840t.de7.h1clayd.click:443",
-          "http_ms": 1903,
-          "jitter_ms": 398,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "185.255.115.103:443",
-          "http_ms": 2042,
-          "jitter_ms": 285,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "206.1.101.206:443",
-          "http_ms": 1931,
-          "jitter_ms": 1212,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "vde.b.qaz.it.com:9543",
-          "http_ms": 2262,
-          "jitter_ms": 1794,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "leviko-de7255.shopingggg.ir:443",
-          "http_ms": 2470,
-          "jitter_ms": 1398,
-          "success_rate": 1.0,
-          "exit": "DE"
-        },
-        {
-          "server": "132.243.163.125:443",
-          "http_ms": 2605,
-          "jitter_ms": 1128,
+          "server": "172.64.88.98:443",
+          "http_ms": 516,
+          "jitter_ms": 38,
           "success_rate": 1.0,
           "exit": "DE"
         },
         {
           "server": "202.61.246.28:443",
-          "http_ms": 2695,
-          "jitter_ms": 998,
+          "http_ms": 522,
+          "jitter_ms": 48,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "179.254.166.8:443",
+          "http_ms": 478,
+          "jitter_ms": 263,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "104.16.242.124:8443",
+          "http_ms": 552,
+          "jitter_ms": 169,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "c2a3fcg.de27.hopnode.icu:443",
+          "http_ms": 484,
+          "jitter_ms": 447,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "vde.b.qaz.it.com:9543",
+          "http_ms": 612,
+          "jitter_ms": 13,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "104.16.106.32:443",
+          "http_ms": 592,
+          "jitter_ms": 176,
           "success_rate": 1.0,
           "exit": "DE"
         },
         {
           "server": "demsn.welnax.ir:9443",
-          "http_ms": 639,
+          "http_ms": 634,
+          "jitter_ms": 28,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "45.135.235.255:443",
+          "http_ms": 588,
+          "jitter_ms": 240,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "8.6.112.0:443",
+          "http_ms": 599,
+          "jitter_ms": 210,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "71b840t.de7.h1clayd.click:443",
+          "http_ms": 724,
+          "jitter_ms": 70,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "206.1.101.206:443",
+          "http_ms": 626,
+          "jitter_ms": 474,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "179.254.166.7:443",
+          "http_ms": 649,
+          "jitter_ms": 398,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "91.107.185.86:16893",
+          "http_ms": 736,
+          "jitter_ms": 78,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "196.196.204.137:443",
+          "http_ms": 749,
+          "jitter_ms": 98,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "tether.dev:443",
+          "http_ms": 726,
+          "jitter_ms": 208,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "static.237.152.62.46.clients.your-server.de:8009",
+          "http_ms": 821,
+          "jitter_ms": 82,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "185.255.115.103:443",
+          "http_ms": 1200,
+          "jitter_ms": 225,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "82.118.19.153:443",
+          "http_ms": 1012,
+          "jitter_ms": 1066,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "82.39.171.12:443",
+          "http_ms": 1420,
+          "jitter_ms": 541,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "201.8.71.251:443",
+          "http_ms": 1540,
+          "jitter_ms": 359,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "cloud-de01.dynv6.net:443",
+          "http_ms": 1874,
+          "jitter_ms": 2461,
+          "success_rate": 1.0,
+          "exit": "DE"
+        },
+        {
+          "server": "92.243.74.23:443",
+          "http_ms": 393,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "DE"
         },
         {
           "server": "178.104.236.189:8455",
-          "http_ms": 661,
+          "http_ms": 483,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "DE"
@@ -702,448 +674,399 @@
     },
     "NL": {
       "tested": 135,
-      "country_verified": 54,
+      "country_verified": 55,
       "wrong_country": 11,
       "retained_old_nodes": false,
       "selected": [
         {
-          "server": "84.245.18.199:26630",
-          "http_ms": 610,
-          "jitter_ms": 41,
-          "success_rate": 1.0,
-          "exit": "NL"
-        },
-        {
-          "server": "51.15.16.68:2053",
-          "http_ms": 628,
-          "jitter_ms": 39,
+          "server": "50.7.169.243:443",
+          "http_ms": 380,
+          "jitter_ms": 35,
           "success_rate": 1.0,
           "exit": "NL"
         },
         {
           "server": "51.158.206.26:23576",
-          "http_ms": 624,
-          "jitter_ms": 58,
+          "http_ms": 402,
+          "jitter_ms": 13,
           "success_rate": 1.0,
           "exit": "NL"
         },
         {
-          "server": "51.158.206.34:23576",
-          "http_ms": 644,
-          "jitter_ms": 14,
-          "success_rate": 1.0,
-          "exit": "NL"
-        },
-        {
-          "server": "50.7.169.243:443",
-          "http_ms": 638,
-          "jitter_ms": 47,
-          "success_rate": 1.0,
-          "exit": "NL"
-        },
-        {
-          "server": "86.54.28.75:443",
-          "http_ms": 673,
-          "jitter_ms": 42,
-          "success_rate": 1.0,
-          "exit": "NL"
-        },
-        {
-          "server": "178.254.168.67:443",
-          "http_ms": 694,
-          "jitter_ms": 12,
-          "success_rate": 1.0,
-          "exit": "NL"
-        },
-        {
-          "server": "nl-next.mediastvor.cc:443",
-          "http_ms": 604,
-          "jitter_ms": 447,
-          "success_rate": 1.0,
-          "exit": "NL"
-        },
-        {
-          "server": "free-amsterdam-node-1.cloudwidecdn.com:443",
-          "http_ms": 710,
-          "jitter_ms": 29,
-          "success_rate": 1.0,
-          "exit": "NL"
-        },
-        {
-          "server": "94.228.222.89:443",
-          "http_ms": 734,
-          "jitter_ms": 21,
-          "success_rate": 1.0,
-          "exit": "NL"
-        },
-        {
-          "server": "89.105.208.118:2083",
-          "http_ms": 742,
-          "jitter_ms": 26,
-          "success_rate": 1.0,
-          "exit": "NL"
-        },
-        {
-          "server": "2.59.183.167:443",
-          "http_ms": 752,
-          "jitter_ms": 75,
-          "success_rate": 1.0,
-          "exit": "NL"
-        },
-        {
-          "server": "xinnusvpn.duckdns.org:8443",
-          "http_ms": 782,
-          "jitter_ms": 48,
-          "success_rate": 1.0,
-          "exit": "NL"
-        },
-        {
-          "server": "104.21.27.10:8443",
-          "http_ms": 804,
+          "server": "84.245.18.199:26630",
+          "http_ms": 400,
           "jitter_ms": 31,
           "success_rate": 1.0,
           "exit": "NL"
         },
         {
-          "server": "196.242.10.64:443",
-          "http_ms": 888,
-          "jitter_ms": 37,
+          "server": "nl-next.mediastvor.cc:443",
+          "http_ms": 360,
+          "jitter_ms": 236,
           "success_rate": 1.0,
           "exit": "NL"
         },
         {
-          "server": "8d3887t.nl25.h1clayd.shop:443",
-          "http_ms": 928,
-          "jitter_ms": 32,
+          "server": "45.94.36.58:443",
+          "http_ms": 416,
+          "jitter_ms": 31,
           "success_rate": 1.0,
           "exit": "NL"
         },
         {
-          "server": "167.17.70.66:443",
-          "http_ms": 925,
-          "jitter_ms": 48,
-          "success_rate": 1.0,
-          "exit": "NL"
-        },
-        {
-          "server": "152.70.58.201:443",
-          "http_ms": 932,
-          "jitter_ms": 130,
-          "success_rate": 1.0,
-          "exit": "NL"
-        },
-        {
-          "server": "79.182.70.192:443",
-          "http_ms": 1044,
-          "jitter_ms": 115,
-          "success_rate": 1.0,
-          "exit": "NL"
-        },
-        {
-          "server": "153.52.85.198:443",
-          "http_ms": 1032,
-          "jitter_ms": 275,
-          "success_rate": 1.0,
-          "exit": "NL"
-        },
-        {
-          "server": "13.143.239.64:443",
-          "http_ms": 1028,
-          "jitter_ms": 617,
-          "success_rate": 1.0,
-          "exit": "NL"
-        },
-        {
-          "server": "153.76.190.31:2083",
-          "http_ms": 1028,
-          "jitter_ms": 619,
-          "success_rate": 1.0,
-          "exit": "NL"
-        },
-        {
-          "server": "179.254.115.118:443",
-          "http_ms": 1197,
-          "jitter_ms": 66,
-          "success_rate": 1.0,
-          "exit": "NL"
-        },
-        {
-          "server": "user.betust.net:443",
-          "http_ms": 1123,
-          "jitter_ms": 452,
-          "success_rate": 1.0,
-          "exit": "NL"
-        },
-        {
-          "server": "fr-free.fastestrelay.com:443",
-          "http_ms": 1233,
-          "jitter_ms": 430,
-          "success_rate": 1.0,
-          "exit": "NL"
-        },
-        {
-          "server": "45.88.176.232:24476",
-          "http_ms": 1248,
-          "jitter_ms": 449,
-          "success_rate": 1.0,
-          "exit": "NL"
-        },
-        {
-          "server": "45.88.176.232:24475",
-          "http_ms": 1326,
-          "jitter_ms": 222,
-          "success_rate": 1.0,
-          "exit": "NL"
-        },
-        {
-          "server": "93.123.101.198:443",
-          "http_ms": 1181,
-          "jitter_ms": 1010,
-          "success_rate": 1.0,
-          "exit": "NL"
-        },
-        {
-          "server": "114d31t.nl22.nodegate.club:443",
-          "http_ms": 1516,
-          "jitter_ms": 459,
-          "success_rate": 1.0,
-          "exit": "NL"
-        },
-        {
-          "server": "13.141.51.162:443",
-          "http_ms": 1689,
-          "jitter_ms": 118,
+          "server": "147.45.61.144:443",
+          "http_ms": 425,
+          "jitter_ms": 28,
           "success_rate": 1.0,
           "exit": "NL"
         },
         {
           "server": "5.39.223.19:443",
-          "http_ms": 1540,
-          "jitter_ms": 1572,
+          "http_ms": 464,
+          "jitter_ms": 36,
+          "success_rate": 1.0,
+          "exit": "NL"
+        },
+        {
+          "server": "153.56.230.63:443",
+          "http_ms": 458,
+          "jitter_ms": 63,
+          "success_rate": 1.0,
+          "exit": "NL"
+        },
+        {
+          "server": "130.78.30.155:25812",
+          "http_ms": 418,
+          "jitter_ms": 309,
+          "success_rate": 1.0,
+          "exit": "NL"
+        },
+        {
+          "server": "87.199.205.28:443",
+          "http_ms": 511,
+          "jitter_ms": 22,
+          "success_rate": 1.0,
+          "exit": "NL"
+        },
+        {
+          "server": "user.betust.net:443",
+          "http_ms": 577,
+          "jitter_ms": 76,
+          "success_rate": 1.0,
+          "exit": "NL"
+        },
+        {
+          "server": "148.135.208.211:24471",
+          "http_ms": 595,
+          "jitter_ms": 8,
+          "success_rate": 1.0,
+          "exit": "NL"
+        },
+        {
+          "server": "8d3887t.nl25.h1clayd.shop:443",
+          "http_ms": 592,
+          "jitter_ms": 26,
+          "success_rate": 1.0,
+          "exit": "NL"
+        },
+        {
+          "server": "167.17.70.66:443",
+          "http_ms": 601,
+          "jitter_ms": 44,
+          "success_rate": 1.0,
+          "exit": "NL"
+        },
+        {
+          "server": "fr-free.fastestrelay.com:443",
+          "http_ms": 605,
+          "jitter_ms": 42,
           "success_rate": 1.0,
           "exit": "NL"
         },
         {
           "server": "164.37.224.246:443",
-          "http_ms": 1896,
-          "jitter_ms": 583,
+          "http_ms": 558,
+          "jitter_ms": 379,
           "success_rate": 1.0,
           "exit": "NL"
         },
         {
-          "server": "132.243.163.174:443",
-          "http_ms": 2162,
-          "jitter_ms": 183,
+          "server": "94.228.222.89:443",
+          "http_ms": 604,
+          "jitter_ms": 220,
           "success_rate": 1.0,
           "exit": "NL"
         },
         {
-          "server": "196.245.153.111:443",
-          "http_ms": 2206,
-          "jitter_ms": 453,
+          "server": "79.182.70.192:443",
+          "http_ms": 637,
+          "jitter_ms": 96,
           "success_rate": 1.0,
           "exit": "NL"
         },
         {
-          "server": "13.141.36.10:443",
-          "http_ms": 2818,
-          "jitter_ms": 23,
+          "server": "104.21.27.10:8443",
+          "http_ms": 626,
+          "jitter_ms": 143,
           "success_rate": 1.0,
           "exit": "NL"
         },
         {
-          "server": "45.86.158.235:443",
-          "http_ms": 2486,
-          "jitter_ms": 1735,
+          "server": "195.206.235.139:443",
+          "http_ms": 594,
+          "jitter_ms": 319,
           "success_rate": 1.0,
           "exit": "NL"
         },
         {
-          "server": "79.182.70.232:443",
-          "http_ms": 3260,
-          "jitter_ms": 245,
+          "server": "179.254.115.118:443",
+          "http_ms": 658,
+          "jitter_ms": 213,
+          "success_rate": 1.0,
+          "exit": "NL"
+        },
+        {
+          "server": "5.23.53.44:443",
+          "http_ms": 705,
+          "jitter_ms": 30,
+          "success_rate": 1.0,
+          "exit": "NL"
+        },
+        {
+          "server": "196.242.10.64:443",
+          "http_ms": 713,
+          "jitter_ms": 82,
+          "success_rate": 1.0,
+          "exit": "NL"
+        },
+        {
+          "server": "free-amsterdam-node-1.cloudwidecdn.com:443",
+          "http_ms": 722,
+          "jitter_ms": 244,
+          "success_rate": 1.0,
+          "exit": "NL"
+        },
+        {
+          "server": "9.247.54.228:443",
+          "http_ms": 758,
+          "jitter_ms": 164,
           "success_rate": 1.0,
           "exit": "NL"
         },
         {
           "server": "164.37.224.238:443",
-          "http_ms": 3564,
-          "jitter_ms": 4,
+          "http_ms": 830,
+          "jitter_ms": 180,
+          "success_rate": 1.0,
+          "exit": "NL"
+        },
+        {
+          "server": "999e67t.nl10.nodegate.club:443",
+          "http_ms": 898,
+          "jitter_ms": 7,
+          "success_rate": 1.0,
+          "exit": "NL"
+        },
+        {
+          "server": "195.206.235.74:443",
+          "http_ms": 860,
+          "jitter_ms": 216,
+          "success_rate": 1.0,
+          "exit": "NL"
+        },
+        {
+          "server": "45.86.158.235:443",
+          "http_ms": 972,
+          "jitter_ms": 928,
+          "success_rate": 1.0,
+          "exit": "NL"
+        },
+        {
+          "server": "93.123.101.198:443",
+          "http_ms": 942,
+          "jitter_ms": 1056,
+          "success_rate": 1.0,
+          "exit": "NL"
+        },
+        {
+          "server": "51.15.16.68:2053",
+          "http_ms": 992,
+          "jitter_ms": 1237,
+          "success_rate": 1.0,
+          "exit": "NL"
+        },
+        {
+          "server": "86.54.28.75:443",
+          "http_ms": 1083,
+          "jitter_ms": 958,
+          "success_rate": 1.0,
+          "exit": "NL"
+        },
+        {
+          "server": "196.245.153.111:443",
+          "http_ms": 1846,
+          "jitter_ms": 119,
+          "success_rate": 1.0,
+          "exit": "NL"
+        },
+        {
+          "server": "130.12.242.106:443",
+          "http_ms": 1640,
+          "jitter_ms": 1189,
+          "success_rate": 1.0,
+          "exit": "NL"
+        },
+        {
+          "server": "201.8.64.254:443",
+          "http_ms": 2166,
+          "jitter_ms": 85,
+          "success_rate": 1.0,
+          "exit": "NL"
+        },
+        {
+          "server": "132.243.163.174:443",
+          "http_ms": 1844,
+          "jitter_ms": 1668,
+          "success_rate": 1.0,
+          "exit": "NL"
+        },
+        {
+          "server": "196.245.153.156:443",
+          "http_ms": 2452,
+          "jitter_ms": 63,
+          "success_rate": 1.0,
+          "exit": "NL"
+        },
+        {
+          "server": "153.52.85.198:443",
+          "http_ms": 2228,
+          "jitter_ms": 969,
           "success_rate": 1.0,
           "exit": "NL"
         }
       ]
     },
     "FI": {
-      "tested": 100,
-      "country_verified": 25,
-      "wrong_country": 11,
+      "tested": 92,
+      "country_verified": 17,
+      "wrong_country": 17,
       "retained_old_nodes": false,
       "selected": [
         {
-          "server": "193.233.199.233:8443",
-          "http_ms": 738,
-          "jitter_ms": 50,
-          "success_rate": 1.0,
-          "exit": "FI"
-        },
-        {
-          "server": "static.91.250.109.65.clients.your-server.de:2087",
-          "http_ms": 876,
-          "jitter_ms": 1,
-          "success_rate": 1.0,
-          "exit": "FI"
-        },
-        {
-          "server": "ifi1.modemjibi.com:993",
-          "http_ms": 1114,
-          "jitter_ms": 32,
-          "success_rate": 1.0,
-          "exit": "FI"
-        },
-        {
-          "server": "89.167.2.185:993",
-          "http_ms": 1106,
-          "jitter_ms": 153,
+          "server": "77.83.247.149:443",
+          "http_ms": 504,
+          "jitter_ms": 27,
           "success_rate": 1.0,
           "exit": "FI"
         },
         {
           "server": "2.27.122.255:443",
-          "http_ms": 1136,
-          "jitter_ms": 337,
-          "success_rate": 1.0,
-          "exit": "FI"
-        },
-        {
-          "server": "df1fa7t.fi6.hopnode.icu:443",
-          "http_ms": 1264,
-          "jitter_ms": 59,
-          "success_rate": 1.0,
-          "exit": "FI"
-        },
-        {
-          "server": "df1fa7t.fi25.nodegate.club:443",
-          "http_ms": 1275,
-          "jitter_ms": 48,
-          "success_rate": 1.0,
-          "exit": "FI"
-        },
-        {
-          "server": "330310t.fi25.nodegate.club:443",
-          "http_ms": 1262,
-          "jitter_ms": 185,
-          "success_rate": 1.0,
-          "exit": "FI"
-        },
-        {
-          "server": "48.103.230.70:443",
-          "http_ms": 1278,
-          "jitter_ms": 632,
-          "success_rate": 1.0,
-          "exit": "FI"
-        },
-        {
-          "server": "45.15.162.220:443",
-          "http_ms": 1387,
-          "jitter_ms": 208,
-          "success_rate": 1.0,
-          "exit": "FI"
-        },
-        {
-          "server": "cd1416t.fi20.nodegate.club:443",
-          "http_ms": 1410,
-          "jitter_ms": 161,
+          "http_ms": 560,
+          "jitter_ms": 29,
           "success_rate": 1.0,
           "exit": "FI"
         },
         {
           "server": "177.202.65.183:8443",
-          "http_ms": 1248,
-          "jitter_ms": 1472,
+          "http_ms": 485,
+          "jitter_ms": 338,
+          "success_rate": 1.0,
+          "exit": "FI"
+        },
+        {
+          "server": "1d26beg.fi20.nodegate.club:443",
+          "http_ms": 559,
+          "jitter_ms": 490,
+          "success_rate": 1.0,
+          "exit": "FI"
+        },
+        {
+          "server": "auto03.techinfodigital.nz:51192",
+          "http_ms": 651,
+          "jitter_ms": 242,
+          "success_rate": 1.0,
+          "exit": "FI"
+        },
+        {
+          "server": "nele.neobo-tooth.ru:2053",
+          "http_ms": 924,
+          "jitter_ms": 31,
           "success_rate": 1.0,
           "exit": "FI"
         },
         {
           "server": "45.15.186.177:23545",
-          "http_ms": 1526,
-          "jitter_ms": 482,
+          "http_ms": 1020,
+          "jitter_ms": 127,
           "success_rate": 1.0,
           "exit": "FI"
         },
         {
-          "server": "164.5.225.84:443",
-          "http_ms": 1590,
-          "jitter_ms": 315,
+          "server": "eb8169g.fi21.hopnode.icu:443",
+          "http_ms": 1300,
+          "jitter_ms": 1030,
           "success_rate": 1.0,
           "exit": "FI"
         },
         {
-          "server": "72.35.246.39:2053",
-          "http_ms": 1492,
-          "jitter_ms": 853,
+          "server": "132.243.163.170:443",
+          "http_ms": 1817,
+          "jitter_ms": 286,
           "success_rate": 1.0,
           "exit": "FI"
         },
         {
-          "server": "648bddt.fi25.nodegate.club:443",
-          "http_ms": 1708,
-          "jitter_ms": 181,
-          "success_rate": 1.0,
+          "server": "193.233.199.233:8443",
+          "http_ms": 493,
+          "jitter_ms": null,
+          "success_rate": 0.5,
           "exit": "FI"
         },
         {
           "server": "150.241.75.79:443",
-          "http_ms": 716,
+          "http_ms": 558,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "FI"
         },
         {
           "server": "latvia-1.shared-download.vip:443",
-          "http_ms": 778,
+          "http_ms": 566,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "FI"
         },
         {
-          "server": "176.108.253.141:443",
-          "http_ms": 790,
+          "server": "176.114.83.150:443",
+          "http_ms": 605,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "FI"
         },
         {
           "server": "217.60.147.54:443",
-          "http_ms": 927,
+          "http_ms": 631,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "FI"
         },
         {
-          "server": "193.188.21.253:10444",
-          "http_ms": 936,
+          "server": "72.35.246.39:2053",
+          "http_ms": 696,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "FI"
         },
         {
-          "server": "176.114.83.145:443",
-          "http_ms": 987,
+          "server": "cd1416t.fi20.nodegate.club:443",
+          "http_ms": 724,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "FI"
         },
         {
-          "server": "1d26beg.fi20.nodegate.club:443",
-          "http_ms": 1323,
-          "jitter_ms": null,
-          "success_rate": 0.5,
-          "exit": "FI"
-        },
-        {
-          "server": "nele.neobo-tooth.ru:2053",
-          "http_ms": 1330,
+          "server": "2b5eb2t.fi21.hopnode.icu:443",
+          "http_ms": 2676,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "FI"
@@ -1151,217 +1074,217 @@
       ]
     },
     "FR": {
-      "tested": 112,
-      "country_verified": 32,
-      "wrong_country": 14,
+      "tested": 107,
+      "country_verified": 41,
+      "wrong_country": 12,
       "retained_old_nodes": false,
       "selected": [
         {
-          "server": "83.243.86.189:443",
-          "http_ms": 633,
-          "jitter_ms": 36,
-          "success_rate": 1.0,
-          "exit": "FR"
-        },
-        {
-          "server": "62.210.91.10:23576",
-          "http_ms": 662,
-          "jitter_ms": 35,
-          "success_rate": 1.0,
-          "exit": "FR"
-        },
-        {
           "server": "62.210.91.2:23576",
-          "http_ms": 668,
-          "jitter_ms": 31,
+          "http_ms": 381,
+          "jitter_ms": 48,
           "success_rate": 1.0,
           "exit": "FR"
         },
         {
-          "server": "194.122.84.180:443",
-          "http_ms": 664,
-          "jitter_ms": 83,
+          "server": "31.97.199.38:8443",
+          "http_ms": 396,
+          "jitter_ms": 50,
           "success_rate": 1.0,
           "exit": "FR"
         },
         {
           "server": "172.99.189.133:52014",
-          "http_ms": 682,
-          "jitter_ms": 56,
+          "http_ms": 427,
+          "jitter_ms": 38,
           "success_rate": 1.0,
           "exit": "FR"
         },
         {
-          "server": "fr3.starmy.store:443",
-          "http_ms": 682,
-          "jitter_ms": 81,
+          "server": "51.77.217.70:2053",
+          "http_ms": 424,
+          "jitter_ms": 57,
           "success_rate": 1.0,
           "exit": "FR"
         },
         {
           "server": "167.17.64.176:52014",
-          "http_ms": 683,
-          "jitter_ms": 78,
+          "http_ms": 432,
+          "jitter_ms": 33,
           "success_rate": 1.0,
           "exit": "FR"
         },
         {
-          "server": "104.224.47.81:443",
-          "http_ms": 740,
-          "jitter_ms": 27,
-          "success_rate": 1.0,
-          "exit": "FR"
-        },
-        {
-          "server": "us-tube-01.kolhoz.fuck-rkn.xyz:443",
-          "http_ms": 770,
-          "jitter_ms": 23,
-          "success_rate": 1.0,
-          "exit": "FR"
-        },
-        {
-          "server": "212.16.92.154:443",
-          "http_ms": 764,
-          "jitter_ms": 119,
-          "success_rate": 1.0,
-          "exit": "FR"
-        },
-        {
-          "server": "api.videodolina.cc:443",
-          "http_ms": 810,
-          "jitter_ms": 2,
-          "success_rate": 1.0,
-          "exit": "FR"
-        },
-        {
-          "server": "pub.plumstatic.com:443",
-          "http_ms": 810,
-          "jitter_ms": 40,
-          "success_rate": 1.0,
-          "exit": "FR"
-        },
-        {
-          "server": "upload.plumstatic.com:443",
-          "http_ms": 823,
-          "jitter_ms": 34,
-          "success_rate": 1.0,
-          "exit": "FR"
-        },
-        {
-          "server": "99.86.127.15:443",
-          "http_ms": 918,
-          "jitter_ms": 43,
+          "server": "62.210.91.10:23576",
+          "http_ms": 416,
+          "jitter_ms": 99,
           "success_rate": 1.0,
           "exit": "FR"
         },
         {
           "server": "167.17.64.42:52014",
-          "http_ms": 857,
-          "jitter_ms": 330,
+          "http_ms": 432,
+          "jitter_ms": 50,
+          "success_rate": 1.0,
+          "exit": "FR"
+        },
+        {
+          "server": "fr3.starmy.store:443",
+          "http_ms": 434,
+          "jitter_ms": 55,
+          "success_rate": 1.0,
+          "exit": "FR"
+        },
+        {
+          "server": "194.122.84.180:443",
+          "http_ms": 440,
+          "jitter_ms": 102,
+          "success_rate": 1.0,
+          "exit": "FR"
+        },
+        {
+          "server": "us-tube-01.kolhoz.fuck-rkn.xyz:443",
+          "http_ms": 468,
+          "jitter_ms": 29,
+          "success_rate": 1.0,
+          "exit": "FR"
+        },
+        {
+          "server": "212.16.92.154:443",
+          "http_ms": 488,
+          "jitter_ms": 64,
+          "success_rate": 1.0,
+          "exit": "FR"
+        },
+        {
+          "server": "pub.plumstatic.com:443",
+          "http_ms": 496,
+          "jitter_ms": 45,
+          "success_rate": 1.0,
+          "exit": "FR"
+        },
+        {
+          "server": "nl-ams-ovh-02.kolhoz.fuck-rkn.xyz:443",
+          "http_ms": 478,
+          "jitter_ms": 127,
+          "success_rate": 1.0,
+          "exit": "FR"
+        },
+        {
+          "server": "upload.plumstatic.com:443",
+          "http_ms": 515,
+          "jitter_ms": 36,
+          "success_rate": 1.0,
+          "exit": "FR"
+        },
+        {
+          "server": "data.plumstatic.com:443",
+          "http_ms": 530,
+          "jitter_ms": 11,
+          "success_rate": 1.0,
+          "exit": "FR"
+        },
+        {
+          "server": "83.243.86.189:443",
+          "http_ms": 628,
+          "jitter_ms": 38,
+          "success_rate": 1.0,
+          "exit": "FR"
+        },
+        {
+          "server": "99.86.127.15:443",
+          "http_ms": 632,
+          "jitter_ms": 29,
           "success_rate": 1.0,
           "exit": "FR"
         },
         {
           "server": "net-v2.bitfabric.cam:443",
-          "http_ms": 1144,
-          "jitter_ms": 125,
+          "http_ms": 796,
+          "jitter_ms": 315,
           "success_rate": 1.0,
           "exit": "FR"
         },
         {
-          "server": "108.158.198.2:443",
-          "http_ms": 1810,
-          "jitter_ms": 208,
+          "server": "178.104.70.11:443",
+          "http_ms": 915,
+          "jitter_ms": 138,
+          "success_rate": 1.0,
+          "exit": "FR"
+        },
+        {
+          "server": "194.55.239.57:666",
+          "http_ms": 908,
+          "jitter_ms": 465,
           "success_rate": 1.0,
           "exit": "FR"
         },
         {
           "server": "net-v.bitfabric.cam:443",
-          "http_ms": 1950,
-          "jitter_ms": 257,
+          "http_ms": 1048,
+          "jitter_ms": 308,
           "success_rate": 1.0,
           "exit": "FR"
         },
         {
-          "server": "nl-ams-ovh-03.kolhoz.fuck-rkn.xyz:443",
-          "http_ms": 1934,
-          "jitter_ms": 322,
+          "server": "104.224.47.81:443",
+          "http_ms": 951,
+          "jitter_ms": 994,
           "success_rate": 1.0,
           "exit": "FR"
         },
         {
-          "server": "37.221.76.116:2092",
-          "http_ms": 2482,
-          "jitter_ms": 699,
+          "server": "31.57.108.24:1001",
+          "http_ms": 1346,
+          "jitter_ms": 149,
           "success_rate": 1.0,
           "exit": "FR"
         },
         {
-          "server": "37.235.217.232:443",
-          "http_ms": 590,
+          "server": "108.158.198.2:443",
+          "http_ms": 1426,
+          "jitter_ms": 16,
+          "success_rate": 1.0,
+          "exit": "FR"
+        },
+        {
+          "server": "161.97.160.224:443",
+          "http_ms": 2148,
+          "jitter_ms": 725,
+          "success_rate": 1.0,
+          "exit": "FR"
+        },
+        {
+          "server": "37.235.217.114:443",
+          "http_ms": 379,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "FR"
         },
         {
           "server": "9.247.23.209:443",
-          "http_ms": 595,
-          "jitter_ms": null,
-          "success_rate": 0.5,
-          "exit": "FR"
-        },
-        {
-          "server": "37.235.217.114:443",
-          "http_ms": 612,
-          "jitter_ms": null,
-          "success_rate": 0.5,
-          "exit": "FR"
-        },
-        {
-          "server": "83.243.86.209:8443",
-          "http_ms": 612,
-          "jitter_ms": null,
-          "success_rate": 0.5,
-          "exit": "FR"
-        },
-        {
-          "server": "163.245.42.56:443",
-          "http_ms": 624,
+          "http_ms": 380,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "FR"
         },
         {
           "server": "104.164.82.74:443",
-          "http_ms": 646,
+          "http_ms": 380,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "FR"
         },
         {
-          "server": "edge.bookmai.com:443",
-          "http_ms": 690,
+          "server": "45.12.30.196:443",
+          "http_ms": 381,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "FR"
         },
         {
-          "server": "37.221.76.117:2092",
-          "http_ms": 1339,
-          "jitter_ms": null,
-          "success_rate": 0.5,
-          "exit": "FR"
-        },
-        {
-          "server": "9.247.23.153:443",
-          "http_ms": 1757,
-          "jitter_ms": null,
-          "success_rate": 0.5,
-          "exit": "FR"
-        },
-        {
-          "server": "nl-ams-ovh-02.kolhoz.fuck-rkn.xyz:443",
-          "http_ms": 1884,
+          "server": "37.235.217.232:443",
+          "http_ms": 383,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "FR"
@@ -1376,154 +1299,154 @@
       "selected": [
         {
           "server": "87.239.135.46:443",
-          "http_ms": 676,
-          "jitter_ms": 29,
-          "success_rate": 1.0,
-          "exit": "PL"
-        },
-        {
-          "server": "201.58.190.223:443",
-          "http_ms": 690,
-          "jitter_ms": 67,
+          "http_ms": 453,
+          "jitter_ms": 24,
           "success_rate": 1.0,
           "exit": "PL"
         },
         {
           "server": "103.246.248.3:443",
-          "http_ms": 724,
-          "jitter_ms": 35,
+          "http_ms": 480,
+          "jitter_ms": 41,
           "success_rate": 1.0,
           "exit": "PL"
         },
         {
           "server": "201.8.64.248:443",
-          "http_ms": 728,
-          "jitter_ms": 49,
+          "http_ms": 500,
+          "jitter_ms": 31,
           "success_rate": 1.0,
           "exit": "PL"
         },
         {
-          "server": "153.56.231.249:443",
-          "http_ms": 752,
-          "jitter_ms": 12,
+          "server": "201.58.190.223:443",
+          "http_ms": 512,
+          "jitter_ms": 39,
           "success_rate": 1.0,
           "exit": "PL"
         },
         {
           "server": "164.5.225.123:443",
-          "http_ms": 754,
-          "jitter_ms": 9,
-          "success_rate": 1.0,
-          "exit": "PL"
-        },
-        {
-          "server": "191.217.253.12:443",
-          "http_ms": 768,
-          "jitter_ms": 59,
-          "success_rate": 1.0,
-          "exit": "PL"
-        },
-        {
-          "server": "89.40.1.66:443",
-          "http_ms": 666,
-          "jitter_ms": 510,
-          "success_rate": 1.0,
-          "exit": "PL"
-        },
-        {
-          "server": "82.118.22.161:443",
-          "http_ms": 783,
-          "jitter_ms": 50,
+          "http_ms": 529,
+          "jitter_ms": 18,
           "success_rate": 1.0,
           "exit": "PL"
         },
         {
           "server": "159.200.230.154:443",
-          "http_ms": 684,
-          "jitter_ms": 531,
-          "success_rate": 1.0,
-          "exit": "PL"
-        },
-        {
-          "server": "4f008dg.pl9.nodegate.club:443",
-          "http_ms": 690,
-          "jitter_ms": 643,
+          "http_ms": 469,
+          "jitter_ms": 304,
           "success_rate": 1.0,
           "exit": "PL"
         },
         {
           "server": "99.86.127.15:443",
-          "http_ms": 892,
-          "jitter_ms": 25,
+          "http_ms": 602,
+          "jitter_ms": 2,
+          "success_rate": 1.0,
+          "exit": "PL"
+        },
+        {
+          "server": "153.56.231.249:443",
+          "http_ms": 598,
+          "jitter_ms": 56,
+          "success_rate": 1.0,
+          "exit": "PL"
+        },
+        {
+          "server": "4f008dg.pl9.nodegate.club:443",
+          "http_ms": 534,
+          "jitter_ms": 503,
+          "success_rate": 1.0,
+          "exit": "PL"
+        },
+        {
+          "server": "150.251.113.34:443",
+          "http_ms": 630,
+          "jitter_ms": 186,
           "success_rate": 1.0,
           "exit": "PL"
         },
         {
           "server": "pol.appict.vip:3443",
-          "http_ms": 892,
-          "jitter_ms": 125,
+          "http_ms": 645,
+          "jitter_ms": 154,
           "success_rate": 1.0,
           "exit": "PL"
         },
         {
-          "server": "206.1.96.38:443",
-          "http_ms": 926,
-          "jitter_ms": 28,
-          "success_rate": 1.0,
-          "exit": "PL"
-        },
-        {
-          "server": "81.90.17.116:777",
-          "http_ms": 1734,
-          "jitter_ms": 2633,
-          "success_rate": 1.0,
-          "exit": "PL"
-        },
-        {
-          "server": "85d9e9g.pl17.hopnode.icu:443",
-          "http_ms": 2398,
-          "jitter_ms": 530,
-          "success_rate": 1.0,
-          "exit": "PL"
-        },
-        {
-          "server": "c10820t.pl4.nodegate.club:443",
-          "http_ms": 2316,
-          "jitter_ms": 1179,
+          "server": "8.6.112.0:443",
+          "http_ms": 822,
+          "jitter_ms": 69,
           "success_rate": 1.0,
           "exit": "PL"
         },
         {
           "server": "d6ae3ft.pl4.nodegate.club:443",
-          "http_ms": 2700,
-          "jitter_ms": 2573,
+          "http_ms": 1029,
+          "jitter_ms": 48,
+          "success_rate": 1.0,
+          "exit": "PL"
+        },
+        {
+          "server": "3c9afat.pl4.nodegate.club:443",
+          "http_ms": 1254,
+          "jitter_ms": 125,
+          "success_rate": 1.0,
+          "exit": "PL"
+        },
+        {
+          "server": "c10820t.pl4.nodegate.club:443",
+          "http_ms": 1629,
+          "jitter_ms": 1010,
+          "success_rate": 1.0,
+          "exit": "PL"
+        },
+        {
+          "server": "188.130.231.29:8506",
+          "http_ms": 1866,
+          "jitter_ms": 1593,
+          "success_rate": 1.0,
+          "exit": "PL"
+        },
+        {
+          "server": "666c5ax.pl2.safetunn.shop:443",
+          "http_ms": 2318,
+          "jitter_ms": 224,
+          "success_rate": 1.0,
+          "exit": "PL"
+        },
+        {
+          "server": "lesson7.schoolpizorbz.xyz:443",
+          "http_ms": 2638,
+          "jitter_ms": 157,
           "success_rate": 1.0,
           "exit": "PL"
         },
         {
           "server": "45.194.66.177:443",
-          "http_ms": 658,
+          "http_ms": 459,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "PL"
         },
         {
-          "server": "150.251.113.34:443",
-          "http_ms": 766,
+          "server": "82.118.22.161:443",
+          "http_ms": 523,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "PL"
         },
         {
-          "server": "lesson7.schoolpizorbz.xyz:443",
-          "http_ms": 833,
+          "server": "81.90.17.116:777",
+          "http_ms": 553,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "PL"
         },
         {
           "server": "144.31.171.1:443",
-          "http_ms": 957,
+          "http_ms": 582,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "PL"
@@ -1531,98 +1454,126 @@
       ]
     },
     "GB": {
-      "tested": 81,
-      "country_verified": 13,
-      "wrong_country": 19,
+      "tested": 65,
+      "country_verified": 17,
+      "wrong_country": 11,
       "retained_old_nodes": false,
       "selected": [
         {
           "server": "51.89.194.151:2053",
-          "http_ms": 626,
-          "jitter_ms": 27,
+          "http_ms": 374,
+          "jitter_ms": 37,
           "success_rate": 1.0,
           "exit": "GB"
         },
         {
           "server": "136.176.68.34:443",
-          "http_ms": 635,
-          "jitter_ms": 26,
-          "success_rate": 1.0,
-          "exit": "GB"
-        },
-        {
-          "server": "178.107.54.36:443",
-          "http_ms": 637,
-          "jitter_ms": 24,
-          "success_rate": 1.0,
-          "exit": "GB"
-        },
-        {
-          "server": "195.72.166.251:443",
-          "http_ms": 1006,
-          "jitter_ms": 72,
-          "success_rate": 1.0,
-          "exit": "GB"
-        },
-        {
-          "server": "94.183.234.245:443",
-          "http_ms": 2084,
-          "jitter_ms": 592,
-          "success_rate": 1.0,
-          "exit": "GB"
-        },
-        {
-          "server": "194.147.173.117:443",
-          "http_ms": 3249,
+          "http_ms": 384,
           "jitter_ms": 60,
           "success_rate": 1.0,
           "exit": "GB"
         },
         {
-          "server": "104.18.32.47:443",
-          "http_ms": 1709,
-          "jitter_ms": null,
-          "success_rate": 0.5,
+          "server": "178.107.54.36:443",
+          "http_ms": 398,
+          "jitter_ms": 48,
+          "success_rate": 1.0,
           "exit": "GB"
         },
         {
-          "server": "172.64.155.209:443",
-          "http_ms": 1828,
-          "jitter_ms": null,
-          "success_rate": 0.5,
+          "server": "195.72.166.251:443",
+          "http_ms": 457,
+          "jitter_ms": 20,
+          "success_rate": 1.0,
           "exit": "GB"
         },
         {
           "server": "chatgpt.com:443",
-          "http_ms": 2009,
-          "jitter_ms": null,
-          "success_rate": 0.5,
+          "http_ms": 885,
+          "jitter_ms": 94,
+          "success_rate": 1.0,
           "exit": "GB"
         },
         {
-          "server": "51.38.71.147:443",
-          "http_ms": 2820,
-          "jitter_ms": null,
-          "success_rate": 0.5,
+          "server": "188.114.98.0:443",
+          "http_ms": 1034,
+          "jitter_ms": 426,
+          "success_rate": 1.0,
+          "exit": "GB"
+        },
+        {
+          "server": "83.147.18.3:443",
+          "http_ms": 905,
+          "jitter_ms": 984,
+          "success_rate": 1.0,
+          "exit": "GB"
+        },
+        {
+          "server": "172.64.155.209:443",
+          "http_ms": 1154,
+          "jitter_ms": 119,
+          "success_rate": 1.0,
           "exit": "GB"
         },
         {
           "server": "217.110.20.141:443",
-          "http_ms": 3197,
-          "jitter_ms": null,
-          "success_rate": 0.5,
+          "http_ms": 1292,
+          "jitter_ms": 987,
+          "success_rate": 1.0,
           "exit": "GB"
         },
         {
           "server": "uk1.connectsuite.org:443",
-          "http_ms": 3286,
-          "jitter_ms": null,
-          "success_rate": 0.5,
+          "http_ms": 1550,
+          "jitter_ms": 342,
+          "success_rate": 1.0,
+          "exit": "GB"
+        },
+        {
+          "server": "51.20.160.11:443",
+          "http_ms": 1673,
+          "jitter_ms": 44,
+          "success_rate": 1.0,
+          "exit": "GB"
+        },
+        {
+          "server": "51.38.71.147:443",
+          "http_ms": 1622,
+          "jitter_ms": 720,
+          "success_rate": 1.0,
           "exit": "GB"
         },
         {
           "server": "87.117.205.16:443",
-          "http_ms": 3399,
+          "http_ms": 2003,
+          "jitter_ms": 156,
+          "success_rate": 1.0,
+          "exit": "GB"
+        },
+        {
+          "server": "154.9.227.100:443",
+          "http_ms": 2248,
+          "jitter_ms": 965,
+          "success_rate": 1.0,
+          "exit": "GB"
+        },
+        {
+          "server": "194.147.173.117:443",
+          "http_ms": 2288,
+          "jitter_ms": 919,
+          "success_rate": 1.0,
+          "exit": "GB"
+        },
+        {
+          "server": "104.18.32.47:443",
+          "http_ms": 2073,
+          "jitter_ms": 1862,
+          "success_rate": 1.0,
+          "exit": "GB"
+        },
+        {
+          "server": "138.124.125.193:10444",
+          "http_ms": 2306,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "GB"
@@ -1630,42 +1581,35 @@
       ]
     },
     "CA": {
-      "tested": 71,
-      "country_verified": 5,
-      "wrong_country": 19,
+      "tested": 49,
+      "country_verified": 4,
+      "wrong_country": 7,
       "retained_old_nodes": false,
       "selected": [
         {
           "server": "66.70.179.198:2053",
-          "http_ms": 396,
-          "jitter_ms": 115,
-          "success_rate": 1.0,
-          "exit": "CA"
-        },
-        {
-          "server": "209.200.246.148:443",
-          "http_ms": 444,
-          "jitter_ms": 170,
-          "success_rate": 1.0,
-          "exit": "CA"
-        },
-        {
-          "server": "37.221.76.117:2093",
-          "http_ms": 1644,
-          "jitter_ms": 13,
+          "http_ms": 198,
+          "jitter_ms": 123,
           "success_rate": 1.0,
           "exit": "CA"
         },
         {
           "server": "179.255.176.26:20129",
-          "http_ms": 1941,
-          "jitter_ms": 376,
+          "http_ms": 1180,
+          "jitter_ms": 307,
           "success_rate": 1.0,
           "exit": "CA"
         },
         {
+          "server": "37.221.76.117:2093",
+          "http_ms": 1377,
+          "jitter_ms": null,
+          "success_rate": 0.5,
+          "exit": "CA"
+        },
+        {
           "server": "37.221.76.116:2093",
-          "http_ms": 1566,
+          "http_ms": 1443,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "CA"
@@ -1673,259 +1617,259 @@
       ]
     },
     "JP": {
-      "tested": 79,
-      "country_verified": 36,
-      "wrong_country": 13,
+      "tested": 130,
+      "country_verified": 45,
+      "wrong_country": 23,
       "retained_old_nodes": false,
       "selected": [
         {
-          "server": "46.250.250.149:2053",
-          "http_ms": 664,
-          "jitter_ms": 430,
-          "success_rate": 1.0,
-          "exit": "JP"
-        },
-        {
           "server": "158.101.151.157:443",
-          "http_ms": 660,
-          "jitter_ms": 468,
+          "http_ms": 826,
+          "jitter_ms": 239,
           "success_rate": 1.0,
           "exit": "JP"
         },
         {
-          "server": "140.238.55.215:46935",
-          "http_ms": 876,
-          "jitter_ms": 357,
+          "server": "154.31.112.237:26418",
+          "http_ms": 1060,
+          "jitter_ms": 118,
+          "success_rate": 1.0,
+          "exit": "JP"
+        },
+        {
+          "server": "46.250.250.149:2053",
+          "http_ms": 989,
+          "jitter_ms": 484,
+          "success_rate": 1.0,
+          "exit": "JP"
+        },
+        {
+          "server": "203.137.165.164:57554",
+          "http_ms": 1090,
+          "jitter_ms": 147,
+          "success_rate": 1.0,
+          "exit": "JP"
+        },
+        {
+          "server": "162.159.228.255:443",
+          "http_ms": 1032,
+          "jitter_ms": 444,
           "success_rate": 1.0,
           "exit": "JP"
         },
         {
           "server": "jp.075661.xyz:46935",
-          "http_ms": 905,
-          "jitter_ms": 342,
+          "http_ms": 1092,
+          "jitter_ms": 251,
           "success_rate": 1.0,
           "exit": "JP"
         },
         {
-          "server": "154.36.152.216:443",
-          "http_ms": 924,
-          "jitter_ms": 280,
+          "server": "129.153.71.28:28863",
+          "http_ms": 1488,
+          "jitter_ms": 282,
           "success_rate": 1.0,
           "exit": "JP"
         },
         {
-          "server": "31.76.91.98:443",
-          "http_ms": 908,
-          "jitter_ms": 564,
+          "server": "107.191.53.86:4798",
+          "http_ms": 1432,
+          "jitter_ms": 521,
           "success_rate": 1.0,
           "exit": "JP"
         },
         {
-          "server": "104.24.0.1:443",
-          "http_ms": 1535,
-          "jitter_ms": 618,
+          "server": "45.77.241.190:8441",
+          "http_ms": 1628,
+          "jitter_ms": 215,
           "success_rate": 1.0,
           "exit": "JP"
         },
         {
-          "server": "172.67.217.240:443",
+          "server": "142.91.101.39:627",
+          "http_ms": 1619,
+          "jitter_ms": 286,
+          "success_rate": 1.0,
+          "exit": "JP"
+        },
+        {
+          "server": "57.129.130.57:52014",
+          "http_ms": 1673,
+          "jitter_ms": 478,
+          "success_rate": 1.0,
+          "exit": "JP"
+        },
+        {
+          "server": "185.220.68.226:20205",
           "http_ms": 1738,
-          "jitter_ms": 285,
+          "jitter_ms": 373,
           "success_rate": 1.0,
           "exit": "JP"
         },
         {
-          "server": "188.114.97.6:443",
-          "http_ms": 1978,
-          "jitter_ms": 100,
+          "server": "79.137.199.52:21",
+          "http_ms": 1802,
+          "jitter_ms": 529,
           "success_rate": 1.0,
           "exit": "JP"
         },
         {
-          "server": "43.170.8.95:443",
-          "http_ms": 1866,
-          "jitter_ms": 2022,
+          "server": "178.105.133.160:4443",
+          "http_ms": 1874,
+          "jitter_ms": 272,
           "success_rate": 1.0,
           "exit": "JP"
         },
         {
-          "server": "104.16.111.202:443",
-          "http_ms": 2344,
-          "jitter_ms": 235,
+          "server": "147.45.42.73:20443",
+          "http_ms": 1937,
+          "jitter_ms": 442,
           "success_rate": 1.0,
           "exit": "JP"
         },
         {
-          "server": "104.19.33.237:443",
-          "http_ms": 2112,
-          "jitter_ms": 1305,
+          "server": "84.22.150.39:7443",
+          "http_ms": 2004,
+          "jitter_ms": 417,
           "success_rate": 1.0,
           "exit": "JP"
         },
         {
-          "server": "104.16.10.72:443",
-          "http_ms": 2274,
-          "jitter_ms": 749,
+          "server": "89.22.224.146:43788",
+          "http_ms": 2170,
+          "jitter_ms": 393,
           "success_rate": 1.0,
           "exit": "JP"
         },
         {
           "server": "154.31.114.162:8443",
-          "http_ms": 2706,
-          "jitter_ms": 333,
-          "success_rate": 1.0,
-          "exit": "JP"
-        },
-        {
-          "server": "152.69.200.216:443",
-          "http_ms": 2696,
-          "jitter_ms": 544,
-          "success_rate": 1.0,
-          "exit": "JP"
-        },
-        {
-          "server": "104.16.111.195:443",
-          "http_ms": 2866,
-          "jitter_ms": 1416,
-          "success_rate": 1.0,
-          "exit": "JP"
-        },
-        {
-          "server": "104.17.50.227:443",
-          "http_ms": 3248,
-          "jitter_ms": 544,
-          "success_rate": 1.0,
-          "exit": "JP"
-        },
-        {
-          "server": "188.114.98.0:443",
-          "http_ms": 1372,
-          "jitter_ms": null,
-          "success_rate": 0.5,
-          "exit": "JP"
-        },
-        {
-          "server": "104.21.34.106:443",
-          "http_ms": 1479,
-          "jitter_ms": null,
-          "success_rate": 0.5,
-          "exit": "JP"
-        },
-        {
-          "server": "104.21.33.59:443",
-          "http_ms": 1547,
-          "jitter_ms": null,
-          "success_rate": 0.5,
-          "exit": "JP"
-        },
-        {
-          "server": "104.18.42.98:443",
-          "http_ms": 1608,
-          "jitter_ms": null,
-          "success_rate": 0.5,
-          "exit": "JP"
-        },
-        {
-          "server": "185.200.66.193:443",
-          "http_ms": 1689,
-          "jitter_ms": null,
-          "success_rate": 0.5,
-          "exit": "JP"
-        },
-        {
-          "server": "104.17.169.13:443",
-          "http_ms": 1751,
-          "jitter_ms": null,
-          "success_rate": 0.5,
-          "exit": "JP"
-        },
-        {
-          "server": "104.19.48.107:443",
-          "http_ms": 2111,
-          "jitter_ms": null,
-          "success_rate": 0.5,
-          "exit": "JP"
-        },
-        {
-          "server": "104.27.46.35:443",
-          "http_ms": 2126,
+          "http_ms": 1119,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "JP"
         },
         {
           "server": "104.21.70.228:443",
-          "http_ms": 2254,
-          "jitter_ms": null,
-          "success_rate": 0.5,
-          "exit": "JP"
-        },
-        {
-          "server": "104.21.6.186:443",
-          "http_ms": 2389,
-          "jitter_ms": null,
-          "success_rate": 0.5,
-          "exit": "JP"
-        },
-        {
-          "server": "104.16.0.1:443",
-          "http_ms": 2437,
-          "jitter_ms": null,
-          "success_rate": 0.5,
-          "exit": "JP"
-        },
-        {
-          "server": "104.21.219.160:443",
-          "http_ms": 2640,
-          "jitter_ms": null,
-          "success_rate": 0.5,
-          "exit": "JP"
-        },
-        {
-          "server": "104.19.33.25:443",
-          "http_ms": 2661,
-          "jitter_ms": null,
-          "success_rate": 0.5,
-          "exit": "JP"
-        },
-        {
-          "server": "172.67.156.147:443",
-          "http_ms": 2681,
+          "http_ms": 1218,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "JP"
         },
         {
           "server": "104.16.10.63:443",
-          "http_ms": 3051,
+          "http_ms": 1765,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "JP"
         },
         {
-          "server": "104.19.164.155:443",
-          "http_ms": 3355,
+          "server": "104.21.34.106:443",
+          "http_ms": 1861,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "JP"
         },
         {
-          "server": "104.26.0.1:443",
-          "http_ms": 3730,
+          "server": "104.19.33.237:443",
+          "http_ms": 1899,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "JP"
         },
         {
           "server": "43.129.80.179:8443",
-          "http_ms": 3761,
+          "http_ms": 2020,
+          "jitter_ms": null,
+          "success_rate": 0.5,
+          "exit": "JP"
+        },
+        {
+          "server": "188.114.98.0:443",
+          "http_ms": 2128,
+          "jitter_ms": null,
+          "success_rate": 0.5,
+          "exit": "JP"
+        },
+        {
+          "server": "104.24.0.1:443",
+          "http_ms": 2180,
+          "jitter_ms": null,
+          "success_rate": 0.5,
+          "exit": "JP"
+        },
+        {
+          "server": "104.19.164.155:443",
+          "http_ms": 2266,
+          "jitter_ms": null,
+          "success_rate": 0.5,
+          "exit": "JP"
+        },
+        {
+          "server": "188.114.97.6:443",
+          "http_ms": 2350,
+          "jitter_ms": null,
+          "success_rate": 0.5,
+          "exit": "JP"
+        },
+        {
+          "server": "104.16.0.1:443",
+          "http_ms": 2495,
+          "jitter_ms": null,
+          "success_rate": 0.5,
+          "exit": "JP"
+        },
+        {
+          "server": "152.69.200.216:443",
+          "http_ms": 2545,
+          "jitter_ms": null,
+          "success_rate": 0.5,
+          "exit": "JP"
+        },
+        {
+          "server": "43.170.8.95:443",
+          "http_ms": 2566,
+          "jitter_ms": null,
+          "success_rate": 0.5,
+          "exit": "JP"
+        },
+        {
+          "server": "185.200.66.193:443",
+          "http_ms": 2597,
+          "jitter_ms": null,
+          "success_rate": 0.5,
+          "exit": "JP"
+        },
+        {
+          "server": "140.238.55.215:46935",
+          "http_ms": 3153,
+          "jitter_ms": null,
+          "success_rate": 0.5,
+          "exit": "JP"
+        },
+        {
+          "server": "104.16.111.202:443",
+          "http_ms": 3178,
+          "jitter_ms": null,
+          "success_rate": 0.5,
+          "exit": "JP"
+        },
+        {
+          "server": "104.27.46.35:443",
+          "http_ms": 3288,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "JP"
         },
         {
           "server": "104.19.12.94:443",
-          "http_ms": 3787,
+          "http_ms": 3393,
+          "jitter_ms": null,
+          "success_rate": 0.5,
+          "exit": "JP"
+        },
+        {
+          "server": "104.21.33.59:443",
+          "http_ms": 3925,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "JP"
@@ -1933,140 +1877,154 @@
       ]
     },
     "SG": {
-      "tested": 64,
-      "country_verified": 21,
-      "wrong_country": 12,
+      "tested": 78,
+      "country_verified": 23,
+      "wrong_country": 11,
       "retained_old_nodes": false,
       "selected": [
         {
           "server": "149.88.106.72:52014",
-          "http_ms": 772,
-          "jitter_ms": 184,
-          "success_rate": 1.0,
-          "exit": "SG"
-        },
-        {
-          "server": "194.233.67.103:2053",
-          "http_ms": 776,
-          "jitter_ms": 197,
-          "success_rate": 1.0,
-          "exit": "SG"
-        },
-        {
-          "server": "45.32.126.249:443",
-          "http_ms": 777,
-          "jitter_ms": 198,
-          "success_rate": 1.0,
-          "exit": "SG"
-        },
-        {
-          "server": "206.206.78.36:443",
-          "http_ms": 778,
-          "jitter_ms": 200,
+          "http_ms": 1047,
+          "jitter_ms": 186,
           "success_rate": 1.0,
           "exit": "SG"
         },
         {
           "server": "47.84.226.221:443",
-          "http_ms": 786,
-          "jitter_ms": 204,
+          "http_ms": 1040,
+          "jitter_ms": 223,
           "success_rate": 1.0,
           "exit": "SG"
         },
         {
-          "server": "134.185.81.5:47881",
-          "http_ms": 804,
-          "jitter_ms": 210,
+          "server": "206.206.78.36:443",
+          "http_ms": 1062,
+          "jitter_ms": 178,
           "success_rate": 1.0,
           "exit": "SG"
         },
         {
-          "server": "140.245.113.33:443",
-          "http_ms": 812,
-          "jitter_ms": 204,
+          "server": "45.32.126.249:443",
+          "http_ms": 1069,
+          "jitter_ms": 186,
+          "success_rate": 1.0,
+          "exit": "SG"
+        },
+        {
+          "server": "sg-sgp03.altare.global:26371",
+          "http_ms": 1062,
+          "jitter_ms": 237,
+          "success_rate": 1.0,
+          "exit": "SG"
+        },
+        {
+          "server": "194.233.67.103:2053",
+          "http_ms": 1094,
+          "jitter_ms": 227,
           "success_rate": 1.0,
           "exit": "SG"
         },
         {
           "server": "144.172.85.49:443",
-          "http_ms": 968,
-          "jitter_ms": 198,
+          "http_ms": 1196,
+          "jitter_ms": 195,
           "success_rate": 1.0,
           "exit": "SG"
         },
         {
-          "server": "103.106.229.177:21004",
-          "http_ms": 1070,
-          "jitter_ms": 161,
+          "server": "140.245.113.33:443",
+          "http_ms": 1306,
+          "jitter_ms": 73,
           "success_rate": 1.0,
           "exit": "SG"
         },
         {
           "server": "103.106.229.177:21003",
-          "http_ms": 1072,
-          "jitter_ms": 172,
+          "http_ms": 1329,
+          "jitter_ms": 192,
+          "success_rate": 1.0,
+          "exit": "SG"
+        },
+        {
+          "server": "103.106.229.177:21001",
+          "http_ms": 1327,
+          "jitter_ms": 210,
+          "success_rate": 1.0,
+          "exit": "SG"
+        },
+        {
+          "server": "219.76.13.166:443",
+          "http_ms": 1361,
+          "jitter_ms": 250,
+          "success_rate": 1.0,
+          "exit": "SG"
+        },
+        {
+          "server": "124.244.55.157:443",
+          "http_ms": 1392,
+          "jitter_ms": 210,
           "success_rate": 1.0,
           "exit": "SG"
         },
         {
           "server": "cloudzy.tvbs747.eu.cc:443",
-          "http_ms": 1150,
-          "jitter_ms": 174,
-          "success_rate": 1.0,
-          "exit": "SG"
-        },
-        {
-          "server": "510.150333.xyz:21001",
-          "http_ms": 1254,
-          "jitter_ms": 132,
+          "http_ms": 1536,
+          "jitter_ms": 129,
           "success_rate": 1.0,
           "exit": "SG"
         },
         {
           "server": "510.150333.xyz:21002",
-          "http_ms": 1259,
-          "jitter_ms": 140,
+          "http_ms": 1600,
+          "jitter_ms": 191,
           "success_rate": 1.0,
+          "exit": "SG"
+        },
+        {
+          "server": "510.150333.xyz:21004",
+          "http_ms": 1948,
+          "jitter_ms": 876,
+          "success_rate": 1.0,
+          "exit": "SG"
+        },
+        {
+          "server": "147.93.173.45:10444",
+          "http_ms": 1349,
+          "jitter_ms": null,
+          "success_rate": 0.5,
+          "exit": "SG"
+        },
+        {
+          "server": "37.221.76.117:2089",
+          "http_ms": 1467,
+          "jitter_ms": null,
+          "success_rate": 0.5,
           "exit": "SG"
         },
         {
           "server": "104.21.68.62:443",
-          "http_ms": 1262,
-          "jitter_ms": 136,
-          "success_rate": 1.0,
-          "exit": "SG"
-        },
-        {
-          "server": "172.67.191.35:443",
-          "http_ms": 1244,
-          "jitter_ms": 212,
-          "success_rate": 1.0,
+          "http_ms": 1481,
+          "jitter_ms": null,
+          "success_rate": 0.5,
           "exit": "SG"
         },
         {
           "server": "cdn.plumstatic.com:443",
-          "http_ms": 1252,
-          "jitter_ms": 207,
-          "success_rate": 1.0,
+          "http_ms": 1548,
+          "jitter_ms": null,
+          "success_rate": 0.5,
           "exit": "SG"
         },
         {
-          "server": "170.114.52.2:443",
-          "http_ms": 1388,
-          "jitter_ms": 328,
-          "success_rate": 1.0,
+          "server": "219.76.13.177:443",
+          "http_ms": 1649,
+          "jitter_ms": null,
+          "success_rate": 0.5,
           "exit": "SG"
         },
         {
-          "server": "www.zoom.us:443",
-          "http_ms": 1455,
-          "jitter_ms": 82,
-          "success_rate": 1.0,
-          "exit": "SG"
-        },
-        {
-          "server": "79.137.174.211:443",
-          "http_ms": 1912,
+          "server": "172.67.191.35:443",
+          "http_ms": 1700,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "SG"
@@ -2074,112 +2032,133 @@
       ]
     },
     "SE": {
-      "tested": 64,
-      "country_verified": 17,
-      "wrong_country": 15,
+      "tested": 73,
+      "country_verified": 20,
+      "wrong_country": 10,
       "retained_old_nodes": false,
       "selected": [
         {
           "server": "138.199.55.246:52014",
-          "http_ms": 698,
-          "jitter_ms": 26,
-          "success_rate": 1.0,
-          "exit": "SE"
-        },
-        {
-          "server": "62.93.166.168:52014",
-          "http_ms": 703,
-          "jitter_ms": 8,
+          "http_ms": 494,
+          "jitter_ms": 35,
           "success_rate": 1.0,
           "exit": "SE"
         },
         {
           "server": "62.93.166.155:52014",
-          "http_ms": 710,
-          "jitter_ms": 6,
-          "success_rate": 1.0,
-          "exit": "SE"
-        },
-        {
-          "server": "85.117.240.159:443",
-          "http_ms": 824,
-          "jitter_ms": 20,
-          "success_rate": 1.0,
-          "exit": "SE"
-        },
-        {
-          "server": "138.124.86.230:48115",
-          "http_ms": 796,
-          "jitter_ms": 304,
-          "success_rate": 1.0,
-          "exit": "SE"
-        },
-        {
-          "server": "f1a8d9g.se5.hopnode.icu:443",
-          "http_ms": 846,
-          "jitter_ms": 633,
-          "success_rate": 1.0,
-          "exit": "SE"
-        },
-        {
-          "server": "196.196.148.227:443",
-          "http_ms": 955,
-          "jitter_ms": 200,
-          "success_rate": 1.0,
-          "exit": "SE"
-        },
-        {
-          "server": "48.103.230.79:443",
-          "http_ms": 862,
-          "jitter_ms": 644,
+          "http_ms": 522,
+          "jitter_ms": 41,
           "success_rate": 1.0,
           "exit": "SE"
         },
         {
           "server": "94.185.83.38:443",
-          "http_ms": 989,
-          "jitter_ms": 210,
+          "http_ms": 531,
+          "jitter_ms": 38,
+          "success_rate": 1.0,
+          "exit": "SE"
+        },
+        {
+          "server": "138.124.86.230:48115",
+          "http_ms": 474,
+          "jitter_ms": 342,
+          "success_rate": 1.0,
+          "exit": "SE"
+        },
+        {
+          "server": "48.103.230.79:443",
+          "http_ms": 476,
+          "jitter_ms": 362,
           "success_rate": 1.0,
           "exit": "SE"
         },
         {
           "server": "f3bca5t.se5.hopnode.icu:443",
-          "http_ms": 1049,
-          "jitter_ms": 112,
+          "http_ms": 694,
+          "jitter_ms": 32,
+          "success_rate": 1.0,
+          "exit": "SE"
+        },
+        {
+          "server": "8.6.112.0:2087",
+          "http_ms": 703,
+          "jitter_ms": 28,
+          "success_rate": 1.0,
+          "exit": "SE"
+        },
+        {
+          "server": "f1a8d9g.se5.hopnode.icu:443",
+          "http_ms": 598,
+          "jitter_ms": 465,
+          "success_rate": 1.0,
+          "exit": "SE"
+        },
+        {
+          "server": "177.3.209.36:443",
+          "http_ms": 964,
+          "jitter_ms": 39,
+          "success_rate": 1.0,
+          "exit": "SE"
+        },
+        {
+          "server": "188.130.231.30:8508",
+          "http_ms": 1070,
+          "jitter_ms": 52,
+          "success_rate": 1.0,
+          "exit": "SE"
+        },
+        {
+          "server": "85.117.240.159:443",
+          "http_ms": 1038,
+          "jitter_ms": 437,
           "success_rate": 1.0,
           "exit": "SE"
         },
         {
           "server": "6d0d3ct.se5.h1clayd.shop:443",
-          "http_ms": 1102,
-          "jitter_ms": 209,
+          "http_ms": 1589,
+          "jitter_ms": 286,
           "success_rate": 1.0,
           "exit": "SE"
         },
         {
-          "server": "188.130.231.29:8508",
-          "http_ms": 1572,
-          "jitter_ms": 67,
+          "server": "196.196.148.227:443",
+          "http_ms": 1711,
+          "jitter_ms": 1656,
           "success_rate": 1.0,
           "exit": "SE"
         },
         {
-          "server": "0ec80ag.se-p1.hopnode.icu:443",
-          "http_ms": 1644,
-          "jitter_ms": 2083,
-          "success_rate": 1.0,
-          "exit": "SE"
-        },
-        {
-          "server": "45.86.158.103:443",
-          "http_ms": 1857,
-          "jitter_ms": 2544,
-          "success_rate": 1.0,
+          "server": "62.93.166.168:52014",
+          "http_ms": 553,
+          "jitter_ms": null,
+          "success_rate": 0.5,
           "exit": "SE"
         },
         {
           "server": "136.148.213.89:443",
-          "http_ms": 930,
+          "http_ms": 1799,
+          "jitter_ms": null,
+          "success_rate": 0.5,
+          "exit": "SE"
+        },
+        {
+          "server": "45.86.158.103:443",
+          "http_ms": 1914,
+          "jitter_ms": null,
+          "success_rate": 0.5,
+          "exit": "SE"
+        },
+        {
+          "server": "0ec80ag.se-p1.hopnode.icu:443",
+          "http_ms": 2584,
+          "jitter_ms": null,
+          "success_rate": 0.5,
+          "exit": "SE"
+        },
+        {
+          "server": "188.130.231.29:8508",
+          "http_ms": 3719,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "SE"
@@ -2187,14 +2166,14 @@
       ]
     },
     "AT": {
-      "tested": 16,
+      "tested": 9,
       "country_verified": 1,
-      "wrong_country": 12,
+      "wrong_country": 4,
       "retained_old_nodes": false,
       "selected": [
         {
           "server": "13.143.137.15:31010",
-          "http_ms": 1002,
+          "http_ms": 817,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "AT"
@@ -2202,199 +2181,199 @@
       ]
     },
     "CZ": {
-      "tested": 27,
-      "country_verified": 4,
-      "wrong_country": 13,
+      "tested": 12,
+      "country_verified": 2,
+      "wrong_country": 4,
       "retained_old_nodes": false,
       "selected": [
         {
-          "server": "212.102.38.25:443",
-          "http_ms": 710,
-          "jitter_ms": 31,
-          "success_rate": 1.0,
-          "exit": "CZ"
-        },
-        {
-          "server": "cz-next.mediastvor.cc:443",
-          "http_ms": 731,
-          "jitter_ms": 614,
-          "success_rate": 1.0,
-          "exit": "CZ"
-        },
-        {
           "server": "187.52.45.179:34812",
-          "http_ms": 952,
-          "jitter_ms": 805,
+          "http_ms": 728,
+          "jitter_ms": 612,
           "success_rate": 1.0,
           "exit": "CZ"
         }
       ]
     },
     "CH": {
-      "tested": 35,
-      "country_verified": 11,
-      "wrong_country": 12,
+      "tested": 26,
+      "country_verified": 12,
+      "wrong_country": 5,
       "retained_old_nodes": false,
       "selected": [
         {
-          "server": "23.166.88.229:52014",
-          "http_ms": 694,
-          "jitter_ms": 18,
-          "success_rate": 1.0,
-          "exit": "CH"
-        },
-        {
           "server": "186.190.215.47:52014",
-          "http_ms": 696,
-          "jitter_ms": 27,
+          "http_ms": 464,
+          "jitter_ms": 22,
           "success_rate": 1.0,
           "exit": "CH"
         },
         {
           "server": "186.190.215.12:52014",
-          "http_ms": 710,
-          "jitter_ms": 33,
+          "http_ms": 460,
+          "jitter_ms": 42,
           "success_rate": 1.0,
           "exit": "CH"
         },
         {
-          "server": "208.69.78.217:2053",
-          "http_ms": 718,
-          "jitter_ms": 68,
+          "server": "23.166.88.229:52014",
+          "http_ms": 468,
+          "jitter_ms": 13,
           "success_rate": 1.0,
           "exit": "CH"
         },
         {
           "server": "134.195.199.16:52014",
-          "http_ms": 722,
-          "jitter_ms": 63,
+          "http_ms": 474,
+          "jitter_ms": 14,
           "success_rate": 1.0,
           "exit": "CH"
         },
         {
           "server": "188.190.23.120:443",
-          "http_ms": 735,
-          "jitter_ms": 236,
+          "http_ms": 416,
+          "jitter_ms": 279,
           "success_rate": 1.0,
           "exit": "CH"
         },
         {
-          "server": "4b7159t.ch3.nodegate.club:443",
-          "http_ms": 878,
-          "jitter_ms": 74,
+          "server": "208.69.78.217:2053",
+          "http_ms": 495,
+          "jitter_ms": 28,
           "success_rate": 1.0,
           "exit": "CH"
         },
         {
-          "server": "6484e3g.ch3.nodegate.club:443",
-          "http_ms": 760,
-          "jitter_ms": 717,
+          "server": "153.56.229.45:443",
+          "http_ms": 548,
+          "jitter_ms": 1,
           "success_rate": 1.0,
           "exit": "CH"
         },
         {
           "server": "45.90.59.15:443",
-          "http_ms": 1391,
-          "jitter_ms": 1430,
+          "http_ms": 616,
+          "jitter_ms": 254,
+          "success_rate": 1.0,
+          "exit": "CH"
+        },
+        {
+          "server": "132.243.167.204:8443",
+          "http_ms": 614,
+          "jitter_ms": 393,
+          "success_rate": 1.0,
+          "exit": "CH"
+        },
+        {
+          "server": "4b7159t.ch3.nodegate.club:443",
+          "http_ms": 866,
+          "jitter_ms": 58,
           "success_rate": 1.0,
           "exit": "CH"
         },
         {
           "server": "50.117.15.225:443",
-          "http_ms": 1766,
-          "jitter_ms": 35,
+          "http_ms": 1544,
+          "jitter_ms": 59,
           "success_rate": 1.0,
           "exit": "CH"
         },
         {
           "server": "lists.soloramtin.cyou:443",
-          "http_ms": 1938,
-          "jitter_ms": 63,
+          "http_ms": 1634,
+          "jitter_ms": 164,
           "success_rate": 1.0,
           "exit": "CH"
         }
       ]
     },
     "IT": {
-      "tested": 38,
-      "country_verified": 5,
-      "wrong_country": 20,
+      "tested": 28,
+      "country_verified": 7,
+      "wrong_country": 13,
       "retained_old_nodes": false,
       "selected": [
         {
           "server": "57.131.38.163:2053",
-          "http_ms": 687,
-          "jitter_ms": 12,
+          "http_ms": 434,
+          "jitter_ms": 38,
           "success_rate": 1.0,
           "exit": "IT"
         },
         {
           "server": "82.118.16.189:443",
-          "http_ms": 917,
-          "jitter_ms": 246,
+          "http_ms": 525,
+          "jitter_ms": 24,
           "success_rate": 1.0,
           "exit": "IT"
         },
         {
-          "server": "thumbs.plumstatic.com:443",
-          "http_ms": 1382,
-          "jitter_ms": 2,
+          "server": "82.118.16.187:443",
+          "http_ms": 530,
+          "jitter_ms": 15,
           "success_rate": 1.0,
           "exit": "IT"
         },
         {
           "server": "audio.plumstatic.com:443",
-          "http_ms": 1378,
-          "jitter_ms": 95,
+          "http_ms": 738,
+          "jitter_ms": 26,
           "success_rate": 1.0,
           "exit": "IT"
         },
         {
           "server": "93.77.191.33:8553",
-          "http_ms": 1406,
-          "jitter_ms": 582,
+          "http_ms": 869,
+          "jitter_ms": 100,
+          "success_rate": 1.0,
+          "exit": "IT"
+        },
+        {
+          "server": "thumbs.plumstatic.com:443",
+          "http_ms": 753,
+          "jitter_ms": 0,
+          "success_rate": 1.0,
+          "exit": "IT"
+        },
+        {
+          "server": "80.211.134.75:443",
+          "http_ms": 1462,
+          "jitter_ms": 201,
           "success_rate": 1.0,
           "exit": "IT"
         }
       ]
     },
     "ES": {
-      "tested": 37,
-      "country_verified": 5,
-      "wrong_country": 12,
+      "tested": 23,
+      "country_verified": 4,
+      "wrong_country": 5,
       "retained_old_nodes": false,
       "selected": [
         {
           "server": "212.227.235.66:2053",
-          "http_ms": 792,
-          "jitter_ms": 31,
-          "success_rate": 1.0,
-          "exit": "ES"
-        },
-        {
-          "server": "196.242.3.9:443",
-          "http_ms": 1148,
-          "jitter_ms": 102,
+          "http_ms": 412,
+          "jitter_ms": 49,
           "success_rate": 1.0,
           "exit": "ES"
         },
         {
           "server": "179.255.176.26:20113",
-          "http_ms": 1158,
-          "jitter_ms": 805,
-          "success_rate": 1.0,
-          "exit": "ES"
-        },
-        {
-          "server": "13.143.137.15:31001",
-          "http_ms": 1274,
+          "http_ms": 534,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "ES"
         },
         {
-          "server": "164.5.225.105:443",
-          "http_ms": 1965,
+          "server": "13.143.137.15:31001",
+          "http_ms": 866,
+          "jitter_ms": null,
+          "success_rate": 0.5,
+          "exit": "ES"
+        },
+        {
+          "server": "196.242.3.9:443",
+          "http_ms": 2116,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "ES"
@@ -2402,186 +2381,199 @@
       ]
     },
     "HK": {
-      "tested": 46,
-      "country_verified": 8,
-      "wrong_country": 12,
+      "tested": 39,
+      "country_verified": 14,
+      "wrong_country": 5,
       "retained_old_nodes": false,
       "selected": [
         {
-          "server": "8.210.92.38:443",
-          "http_ms": 710,
-          "jitter_ms": 198,
+          "server": "38.207.178.28:20086",
+          "http_ms": 1039,
+          "jitter_ms": 96,
+          "success_rate": 1.0,
+          "exit": "HK"
+        },
+        {
+          "server": "156.226.168.221:35193",
+          "http_ms": 1038,
+          "jitter_ms": 164,
           "success_rate": 1.0,
           "exit": "HK"
         },
         {
           "server": "8.217.1.203:8443",
-          "http_ms": 736,
-          "jitter_ms": 188,
+          "http_ms": 1094,
+          "jitter_ms": 14,
           "success_rate": 1.0,
           "exit": "HK"
         },
         {
-          "server": "38.207.178.28:20086",
-          "http_ms": 964,
-          "jitter_ms": 8,
+          "server": "hk3n.wxgqlfx.vip:35193",
+          "http_ms": 1066,
+          "jitter_ms": 211,
           "success_rate": 1.0,
           "exit": "HK"
         },
         {
-          "server": "tw-01.xn--9kqp42aims.top:443",
-          "http_ms": 904,
-          "jitter_ms": 263,
+          "server": "167.148.6.161:2083",
+          "http_ms": 1187,
+          "jitter_ms": 388,
           "success_rate": 1.0,
           "exit": "HK"
         },
         {
-          "server": "103.238.227.211:21001",
-          "http_ms": 1095,
-          "jitter_ms": 220,
+          "server": "185.206.171.66:8443",
+          "http_ms": 1260,
+          "jitter_ms": 205,
           "success_rate": 1.0,
           "exit": "HK"
         },
         {
           "server": "103.238.227.211:21004",
-          "http_ms": 1106,
-          "jitter_ms": 203,
+          "http_ms": 1340,
+          "jitter_ms": 190,
+          "success_rate": 1.0,
+          "exit": "HK"
+        },
+        {
+          "server": "103.238.227.211:21003",
+          "http_ms": 1340,
+          "jitter_ms": 199,
+          "success_rate": 1.0,
+          "exit": "HK"
+        },
+        {
+          "server": "138.2.44.32:443",
+          "http_ms": 1448,
+          "jitter_ms": 200,
+          "success_rate": 1.0,
+          "exit": "HK"
+        },
+        {
+          "server": "62.72.45.223:443",
+          "http_ms": 1575,
+          "jitter_ms": 180,
           "success_rate": 1.0,
           "exit": "HK"
         },
         {
           "server": "cdn3.bpcdn.cc:443",
-          "http_ms": 1318,
-          "jitter_ms": 306,
+          "http_ms": 1795,
+          "jitter_ms": 266,
+          "success_rate": 1.0,
+          "exit": "HK"
+        },
+        {
+          "server": "157.228.172.171:8443",
+          "http_ms": 2077,
+          "jitter_ms": 206,
+          "success_rate": 1.0,
+          "exit": "HK"
+        },
+        {
+          "server": "103.247.28.203:443",
+          "http_ms": 2238,
+          "jitter_ms": 406,
           "success_rate": 1.0,
           "exit": "HK"
         }
       ]
     },
     "KR": {
-      "tested": 21,
-      "country_verified": 4,
-      "wrong_country": 13,
+      "tested": 15,
+      "country_verified": 3,
+      "wrong_country": 5,
       "retained_old_nodes": false,
       "selected": [
         {
           "server": "8.220.198.29:443",
-          "http_ms": 664,
-          "jitter_ms": 276,
-          "success_rate": 1.0,
-          "exit": "KR"
-        },
-        {
-          "server": "27.102.129.91:443",
-          "http_ms": 673,
-          "jitter_ms": 272,
+          "http_ms": 933,
+          "jitter_ms": 290,
           "success_rate": 1.0,
           "exit": "KR"
         },
         {
           "server": "151.245.106.49:2053",
-          "http_ms": 865,
-          "jitter_ms": 210,
+          "http_ms": 1116,
+          "jitter_ms": 295,
           "success_rate": 1.0,
           "exit": "KR"
         },
         {
-          "server": "kd1.kr.fastline0927.com:443",
-          "http_ms": 836,
-          "jitter_ms": 529,
+          "server": "140.245.78.119:8443",
+          "http_ms": 1230,
+          "jitter_ms": 283,
           "success_rate": 1.0,
           "exit": "KR"
         }
       ]
     },
     "AU": {
-      "tested": 16,
+      "tested": 10,
       "country_verified": 2,
-      "wrong_country": 12,
+      "wrong_country": 6,
       "retained_old_nodes": false,
       "selected": [
         {
           "server": "51.161.204.242:443",
-          "http_ms": 863,
-          "jitter_ms": 330,
+          "http_ms": 980,
+          "jitter_ms": 329,
           "success_rate": 1.0,
           "exit": "AU"
         },
         {
           "server": "46.250.240.80:2053",
-          "http_ms": 1032,
-          "jitter_ms": 427,
+          "http_ms": 1120,
+          "jitter_ms": 375,
           "success_rate": 1.0,
           "exit": "AU"
         }
       ]
     },
     "TW": {
-      "tested": 20,
-      "country_verified": 3,
-      "wrong_country": 12,
+      "tested": 19,
+      "country_verified": 1,
+      "wrong_country": 5,
       "retained_old_nodes": false,
       "selected": [
         {
-          "server": "103.246.219.152:443",
-          "http_ms": 720,
-          "jitter_ms": 236,
-          "success_rate": 1.0,
-          "exit": "TW"
-        },
-        {
-          "server": "sky1.tw.fastline0927.com:443",
-          "http_ms": 756,
-          "jitter_ms": 173,
-          "success_rate": 1.0,
-          "exit": "TW"
-        },
-        {
-          "server": "tww.cf.877774.xyz:443",
-          "http_ms": 1076,
-          "jitter_ms": 82,
+          "server": "83.147.14.62:8443",
+          "http_ms": 1200,
+          "jitter_ms": 231,
           "success_rate": 1.0,
           "exit": "TW"
         }
       ]
     },
     "TR": {
-      "tested": 40,
-      "country_verified": 1,
-      "wrong_country": 14,
-      "retained_old_nodes": false,
+      "tested": 27,
+      "country_verified": 0,
+      "wrong_country": 6,
+      "retained_old_nodes": true,
       "selected": [
         {
           "server": "62.60.233.117:443",
-          "http_ms": 821,
-          "jitter_ms": 140,
-          "success_rate": 1.0,
-          "exit": "TR"
+          "http_ms": null,
+          "jitter_ms": null,
+          "success_rate": 0,
+          "exit": "previously checked"
         }
       ]
     },
     "UA": {
-      "tested": 17,
-      "country_verified": 2,
-      "wrong_country": 12,
+      "tested": 8,
+      "country_verified": 1,
+      "wrong_country": 6,
       "retained_old_nodes": false,
       "selected": [
         {
           "server": "201.8.89.27:2053",
-          "http_ms": 2511,
-          "jitter_ms": 950,
+          "http_ms": 680,
+          "jitter_ms": 11,
           "success_rate": 1.0,
-          "exit": "UA"
-        },
-        {
-          "server": "65.109.244.83:2087",
-          "http_ms": 903,
-          "jitter_ms": null,
-          "success_rate": 0.5,
           "exit": "UA"
         }
       ]
     }
-  },
-  "ru_updated_utc": "2026-12-06T00:33:11Z"
+  }
 }
