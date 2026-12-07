@@ -349,44 +349,65 @@
       ]
     },
     "RU": {
-      "tested": 338,
-      "country_verified": 5,
-      "wrong_country": 87,
+      "tested": 354,
+      "country_verified": 8,
+      "wrong_country": 80,
       "retained_old_nodes": false,
       "selected": [
         {
           "server": "201.51.12.98:443",
-          "http_ms": 526,
-          "jitter_ms": 345,
-          "success_rate": 1.0,
-          "exit": "RU"
-        },
-        {
-          "server": "201.24.116.192:443",
-          "http_ms": 528,
-          "jitter_ms": 340,
+          "http_ms": 722,
+          "jitter_ms": 419,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
           "server": "200.169.179.233:443",
-          "http_ms": 528,
-          "jitter_ms": 350,
+          "http_ms": 706,
+          "jitter_ms": 495,
+          "success_rate": 1.0,
+          "exit": "RU"
+        },
+        {
+          "server": "201.24.116.192:443",
+          "http_ms": 709,
+          "jitter_ms": 492,
+          "success_rate": 1.0,
+          "exit": "RU"
+        },
+        {
+          "server": "46.243.234.101:445",
+          "http_ms": 757,
+          "jitter_ms": 578,
+          "success_rate": 1.0,
+          "exit": "RU"
+        },
+        {
+          "server": "78.159.246.83:445",
+          "http_ms": 767,
+          "jitter_ms": 608,
+          "success_rate": 1.0,
+          "exit": "RU"
+        },
+        {
+          "server": "78.159.240.11:445",
+          "http_ms": 806,
+          "jitter_ms": 630,
+          "success_rate": 1.0,
+          "exit": "RU"
+        },
+        {
+          "server": "92.243.66.216:443",
+          "http_ms": 978,
+          "jitter_ms": 41,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
           "server": "vps3.nemnogogo.com:443",
-          "http_ms": 576,
-          "jitter_ms": 425,
+          "http_ms": 1057,
+          "jitter_ms": 1214,
           "success_rate": 1.0,
-          "exit": "RU"
-        },
-        {
-          "server": "147.45.175.81:443",
-          "http_ms": 647,
-          "jitter_ms": null,
-          "success_rate": 0.5,
           "exit": "RU"
         }
       ]
@@ -2583,5 +2604,5 @@
       ]
     }
   },
-  "ru_updated_utc": "2026-12-07T08:54:39Z"
+  "ru_updated_utc": "2026-12-07T23:16:02Z"
 }
