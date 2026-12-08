@@ -349,49 +349,21 @@
       ]
     },
     "RU": {
-      "tested": 269,
-      "country_verified": 6,
-      "wrong_country": 61,
+      "tested": 319,
+      "country_verified": 2,
+      "wrong_country": 64,
       "retained_old_nodes": false,
       "selected": [
         {
-          "server": "201.51.12.98:443",
-          "http_ms": 565,
-          "jitter_ms": 368,
-          "success_rate": 1.0,
+          "server": "3ac64dg.msk5.hopnode.icu:443",
+          "http_ms": 735,
+          "jitter_ms": null,
+          "success_rate": 0.5,
           "exit": "RU"
         },
         {
           "server": "9a7c6ct.msk5.hopnode.icu:443",
-          "http_ms": 922,
-          "jitter_ms": 109,
-          "success_rate": 1.0,
-          "exit": "RU"
-        },
-        {
-          "server": "3ac64dg.msk5.hopnode.icu:443",
-          "http_ms": 1640,
-          "jitter_ms": 2273,
-          "success_rate": 1.0,
-          "exit": "RU"
-        },
-        {
-          "server": "200.169.179.233:443",
-          "http_ms": 750,
-          "jitter_ms": null,
-          "success_rate": 0.5,
-          "exit": "RU"
-        },
-        {
-          "server": "vps3.nemnogogo.com:443",
-          "http_ms": 813,
-          "jitter_ms": null,
-          "success_rate": 0.5,
-          "exit": "RU"
-        },
-        {
-          "server": "201.24.116.192:443",
-          "http_ms": 825,
+          "http_ms": 2508,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "RU"
@@ -2344,5 +2316,6 @@
         }
       ]
     }
-  }
+  },
+  "ru_updated_utc": "2026-12-08T23:46:16Z"
 }
