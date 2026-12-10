@@ -349,30 +349,30 @@
       ]
     },
     "RU": {
-      "tested": 321,
+      "tested": 319,
       "country_verified": 3,
-      "wrong_country": 83,
+      "wrong_country": 75,
       "retained_old_nodes": false,
       "selected": [
         {
-          "server": "201.51.12.98:443",
-          "http_ms": 606,
-          "jitter_ms": 351,
+          "server": "3ac64dg.msk5.hopnode.icu:443",
+          "http_ms": 846,
+          "jitter_ms": 775,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
           "server": "9a7c6ct.msk5.hopnode.icu:443",
-          "http_ms": 882,
-          "jitter_ms": 309,
+          "http_ms": 1074,
+          "jitter_ms": 34,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
-          "server": "3ac64dg.msk5.hopnode.icu:443",
-          "http_ms": 814,
-          "jitter_ms": 635,
-          "success_rate": 1.0,
+          "server": "83.141.70.102:443",
+          "http_ms": 923,
+          "jitter_ms": null,
+          "success_rate": 0.5,
           "exit": "RU"
         }
       ]
@@ -2946,5 +2946,6 @@
         }
       ]
     }
-  }
+  },
+  "ru_updated_utc": "2026-12-10T03:36:10Z"
 }
