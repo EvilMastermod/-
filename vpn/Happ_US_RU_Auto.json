@@ -10809,6 +10809,37 @@
         "settings": {
           "vnext": [
             {
+              "address": "201.51.12.98",
+              "port": 443,
+              "users": [
+                {
+                  "id": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "vps3.nemnogogo.com",
+            "allowInsecure": false,
+            "fingerprint": "chrome"
+          },
+          "grpcSettings": {
+            "serviceName": "mobile.api.Event",
+            "multiMode": false
+          }
+        }
+      },
+      {
+        "tag": "world-239",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "3ac64dg.msk5.hopnode.icu",
               "port": 443,
               "users": [
@@ -10837,7 +10868,7 @@
         }
       },
       {
-        "tag": "world-239",
+        "tag": "world-240",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -10862,36 +10893,6 @@
             "shortId": "2c88f347d4db6b6c",
             "serverName": "9a7c6ct.msk5.hopnode.icu",
             "fingerprint": "",
-            "spiderX": "/"
-          }
-        }
-      },
-      {
-        "tag": "world-240",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "83.141.70.102",
-              "port": 443,
-              "users": [
-                {
-                  "id": "d061d0e9-1349-499b-99fa-6ff91d23097d",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "publicKey": "VpN3_lWVgQvtLOgSfnV90HJNfHuEp8-kpcLlcWfcWxA",
-            "shortId": "caee11cf164c6e6a",
-            "serverName": "ru1.cloudgran.net",
-            "fingerprint": "firefox",
             "spiderX": "/"
           }
         }
@@ -10988,6 +10989,37 @@
         "settings": {
           "vnext": [
             {
+              "address": "201.51.12.98",
+              "port": 443,
+              "users": [
+                {
+                  "id": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "vps3.nemnogogo.com",
+            "allowInsecure": false,
+            "fingerprint": "chrome"
+          },
+          "grpcSettings": {
+            "serviceName": "mobile.api.Event",
+            "multiMode": false
+          }
+        }
+      },
+      {
+        "tag": "ru-2",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "3ac64dg.msk5.hopnode.icu",
               "port": 443,
               "users": [
@@ -11016,7 +11048,7 @@
         }
       },
       {
-        "tag": "ru-2",
+        "tag": "ru-3",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -11041,36 +11073,6 @@
             "shortId": "2c88f347d4db6b6c",
             "serverName": "9a7c6ct.msk5.hopnode.icu",
             "fingerprint": "",
-            "spiderX": "/"
-          }
-        }
-      },
-      {
-        "tag": "ru-3",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "83.141.70.102",
-              "port": 443,
-              "users": [
-                {
-                  "id": "d061d0e9-1349-499b-99fa-6ff91d23097d",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "publicKey": "VpN3_lWVgQvtLOgSfnV90HJNfHuEp8-kpcLlcWfcWxA",
-            "shortId": "caee11cf164c6e6a",
-            "serverName": "ru1.cloudgran.net",
-            "fingerprint": "firefox",
             "spiderX": "/"
           }
         }
@@ -11167,6 +11169,37 @@
         "settings": {
           "vnext": [
             {
+              "address": "201.51.12.98",
+              "port": 443,
+              "users": [
+                {
+                  "id": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "vps3.nemnogogo.com",
+            "allowInsecure": false,
+            "fingerprint": "chrome"
+          },
+          "grpcSettings": {
+            "serviceName": "mobile.api.Event",
+            "multiMode": false
+          }
+        }
+      },
+      {
+        "tag": "ru-fast-2",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "3ac64dg.msk5.hopnode.icu",
               "port": 443,
               "users": [
@@ -11195,7 +11228,7 @@
         }
       },
       {
-        "tag": "ru-fast-2",
+        "tag": "ru-fast-3",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -11316,6 +11349,37 @@
         "settings": {
           "vnext": [
             {
+              "address": "201.51.12.98",
+              "port": 443,
+              "users": [
+                {
+                  "id": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "vps3.nemnogogo.com",
+            "allowInsecure": false,
+            "fingerprint": "chrome"
+          },
+          "grpcSettings": {
+            "serviceName": "mobile.api.Event",
+            "multiMode": false
+          }
+        }
+      },
+      {
+        "tag": "ru-game-2",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "3ac64dg.msk5.hopnode.icu",
               "port": 443,
               "users": [
@@ -11340,36 +11404,6 @@
           "grpcSettings": {
             "serviceName": "df15f9ab7ee1",
             "multiMode": false
-          }
-        }
-      },
-      {
-        "tag": "ru-game-2",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "83.141.70.102",
-              "port": 443,
-              "users": [
-                {
-                  "id": "d061d0e9-1349-499b-99fa-6ff91d23097d",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "publicKey": "VpN3_lWVgQvtLOgSfnV90HJNfHuEp8-kpcLlcWfcWxA",
-            "shortId": "caee11cf164c6e6a",
-            "serverName": "ru1.cloudgran.net",
-            "fingerprint": "firefox",
-            "spiderX": "/"
           }
         }
       },
@@ -11495,6 +11529,103 @@
         "settings": {
           "vnext": [
             {
+              "address": "201.51.12.98",
+              "port": 443,
+              "users": [
+                {
+                  "id": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "vps3.nemnogogo.com",
+            "allowInsecure": false,
+            "fingerprint": "chrome"
+          },
+          "grpcSettings": {
+            "serviceName": "mobile.api.Event",
+            "multiMode": false
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom",
+        "settings": {}
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "geoip:private"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks",
+            "http"
+          ],
+          "outboundTag": "proxy"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "XetsiwVPN · 🇷🇺 РОССИЯ — СЕРВЕР 2",
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "1.1.1.1",
+        "8.8.8.8"
+      ]
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ]
+        }
+      },
+      {
+        "tag": "http",
+        "listen": "127.0.0.1",
+        "port": 10809,
+        "protocol": "http",
+        "settings": {}
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "3ac64dg.msk5.hopnode.icu",
               "port": 443,
               "users": [
@@ -11550,7 +11681,7 @@
     }
   },
   {
-    "remarks": "XetsiwVPN · 🇷🇺 РОССИЯ — СЕРВЕР 2",
+    "remarks": "XetsiwVPN · 🇷🇺 РОССИЯ — СЕРВЕР 3",
     "log": {
       "loglevel": "warning"
     },
@@ -11646,102 +11777,6 @@
     }
   },
   {
-    "remarks": "XetsiwVPN · 🇷🇺 РОССИЯ — СЕРВЕР 3",
-    "log": {
-      "loglevel": "warning"
-    },
-    "dns": {
-      "servers": [
-        "1.1.1.1",
-        "8.8.8.8"
-      ]
-    },
-    "inbounds": [
-      {
-        "tag": "socks",
-        "listen": "127.0.0.1",
-        "port": 10808,
-        "protocol": "socks",
-        "settings": {
-          "auth": "noauth",
-          "udp": true
-        },
-        "sniffing": {
-          "enabled": true,
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ]
-        }
-      },
-      {
-        "tag": "http",
-        "listen": "127.0.0.1",
-        "port": 10809,
-        "protocol": "http",
-        "settings": {}
-      }
-    ],
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "83.141.70.102",
-              "port": 443,
-              "users": [
-                {
-                  "id": "d061d0e9-1349-499b-99fa-6ff91d23097d",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "publicKey": "VpN3_lWVgQvtLOgSfnV90HJNfHuEp8-kpcLlcWfcWxA",
-            "shortId": "caee11cf164c6e6a",
-            "serverName": "ru1.cloudgran.net",
-            "fingerprint": "firefox",
-            "spiderX": "/"
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom",
-        "settings": {}
-      }
-    ],
-    "routing": {
-      "domainStrategy": "AsIs",
-      "rules": [
-        {
-          "type": "field",
-          "ip": [
-            "geoip:private"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "inboundTag": [
-            "socks",
-            "http"
-          ],
-          "outboundTag": "proxy"
-        }
-      ]
-    }
-  },
-  {
     "remarks": "XetsiwVPN · 🎧 DISCORD — РОССИЯ — ГОЛОС RTC",
     "log": {
       "loglevel": "warning"
@@ -11786,11 +11821,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "3ac64dg.msk5.hopnode.icu",
+              "address": "201.51.12.98",
               "port": 443,
               "users": [
                 {
-                  "id": "45e66283-51ea-4184-8104-bef27b73b989",
+                  "id": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
                   "encryption": "none"
                 }
               ]
@@ -11799,16 +11834,14 @@
         },
         "streamSettings": {
           "network": "grpc",
-          "security": "reality",
-          "realitySettings": {
-            "publicKey": "4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0",
-            "shortId": "36042356472229fd",
-            "serverName": "3ac64dg.msk5.hopnode.icu",
-            "fingerprint": "",
-            "spiderX": "/"
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "vps3.nemnogogo.com",
+            "allowInsecure": false,
+            "fingerprint": "chrome"
           },
           "grpcSettings": {
-            "serviceName": "df15f9ab7ee1",
+            "serviceName": "mobile.api.Event",
             "multiMode": false
           }
         }
@@ -11890,27 +11923,30 @@
         "settings": {
           "vnext": [
             {
-              "address": "9a7c6ct.msk5.hopnode.icu",
+              "address": "3ac64dg.msk5.hopnode.icu",
               "port": 443,
               "users": [
                 {
                   "id": "45e66283-51ea-4184-8104-bef27b73b989",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
+          "network": "grpc",
           "security": "reality",
           "realitySettings": {
-            "publicKey": "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4",
-            "shortId": "2c88f347d4db6b6c",
-            "serverName": "9a7c6ct.msk5.hopnode.icu",
+            "publicKey": "4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0",
+            "shortId": "36042356472229fd",
+            "serverName": "3ac64dg.msk5.hopnode.icu",
             "fingerprint": "",
             "spiderX": "/"
+          },
+          "grpcSettings": {
+            "serviceName": "df15f9ab7ee1",
+            "multiMode": false
           }
         }
       },
