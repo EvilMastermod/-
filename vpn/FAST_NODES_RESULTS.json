@@ -349,28 +349,35 @@
       ]
     },
     "RU": {
-      "tested": 341,
-      "country_verified": 3,
-      "wrong_country": 70,
+      "tested": 370,
+      "country_verified": 4,
+      "wrong_country": 78,
       "retained_old_nodes": false,
       "selected": [
         {
-          "server": "xsru1.ddnsfree.com:443",
-          "http_ms": 658,
-          "jitter_ms": null,
-          "success_rate": 0.5,
+          "server": "159.194.229.179:443",
+          "http_ms": 806,
+          "jitter_ms": 143,
+          "success_rate": 1.0,
           "exit": "RU"
         },
         {
           "server": "147.45.175.81:443",
-          "http_ms": 695,
+          "http_ms": 674,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "RU"
         },
         {
-          "server": "159.194.229.179:443",
-          "http_ms": 764,
+          "server": "xsru1.ddnsfree.com:443",
+          "http_ms": 674,
+          "jitter_ms": null,
+          "success_rate": 0.5,
+          "exit": "RU"
+        },
+        {
+          "server": "xsru2.freeddns.org:443",
+          "http_ms": 1224,
           "jitter_ms": null,
           "success_rate": 0.5,
           "exit": "RU"
@@ -2330,5 +2337,6 @@
         }
       ]
     }
-  }
+  },
+  "ru_updated_utc": "2026-12-16T11:56:25Z"
 }
