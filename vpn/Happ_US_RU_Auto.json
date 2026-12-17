@@ -10536,7 +10536,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "smallyak.com",
+              "address": "185.86.145.118",
               "port": 2053,
               "users": [
                 {
@@ -10569,38 +10569,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "xsru1.ddnsfree.com",
-              "port": 443,
-              "users": [
-                {
-                  "id": "c90395e6-2140-47ad-a54d-9b166729d3ef",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "xsru1.ddnsfree.com",
-            "allowInsecure": false,
-            "fingerprint": "random"
-          },
-          "grpcSettings": {
-            "serviceName": "grpc-ru",
-            "multiMode": false
-          }
-        }
-      },
-      {
-        "tag": "world-237",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "185.86.145.118",
+              "address": "smallyak.com",
               "port": 2053,
               "users": [
                 {
@@ -10624,36 +10593,6 @@
             "headers": {
               "Host": "smallyak.com"
             }
-          }
-        }
-      },
-      {
-        "tag": "world-238",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "159.194.229.179",
-              "port": 443,
-              "users": [
-                {
-                  "id": "110bbb92-bdb1-4970-8989-7b2c6e5a1762",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "publicKey": "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno",
-            "shortId": "00000000",
-            "serverName": "static.rutube.ru",
-            "fingerprint": "firefox",
-            "spiderX": "/"
           }
         }
       },
@@ -10749,7 +10688,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "smallyak.com",
+              "address": "185.86.145.118",
               "port": 2053,
               "users": [
                 {
@@ -10782,38 +10721,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "xsru1.ddnsfree.com",
-              "port": 443,
-              "users": [
-                {
-                  "id": "c90395e6-2140-47ad-a54d-9b166729d3ef",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "xsru1.ddnsfree.com",
-            "allowInsecure": false,
-            "fingerprint": "random"
-          },
-          "grpcSettings": {
-            "serviceName": "grpc-ru",
-            "multiMode": false
-          }
-        }
-      },
-      {
-        "tag": "ru-3",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "185.86.145.118",
+              "address": "smallyak.com",
               "port": 2053,
               "users": [
                 {
@@ -10837,36 +10745,6 @@
             "headers": {
               "Host": "smallyak.com"
             }
-          }
-        }
-      },
-      {
-        "tag": "ru-4",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "159.194.229.179",
-              "port": 443,
-              "users": [
-                {
-                  "id": "110bbb92-bdb1-4970-8989-7b2c6e5a1762",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "publicKey": "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno",
-            "shortId": "00000000",
-            "serverName": "static.rutube.ru",
-            "fingerprint": "firefox",
-            "spiderX": "/"
           }
         }
       },
@@ -10958,6 +10836,39 @@
     "outbounds": [
       {
         "tag": "ru-fast-1",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "185.86.145.118",
+              "port": 2053,
+              "users": [
+                {
+                  "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "smallyak.com",
+            "allowInsecure": false,
+            "fingerprint": "chrome"
+          },
+          "wsSettings": {
+            "path": "/api/v2/events",
+            "headers": {
+              "Host": "smallyak.com"
+            }
+          }
+        }
+      },
+      {
+        "tag": "ru-fast-2",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -11081,37 +10992,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "xsru1.ddnsfree.com",
-              "port": 443,
-              "users": [
-                {
-                  "id": "c90395e6-2140-47ad-a54d-9b166729d3ef",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "xsru1.ddnsfree.com",
-            "allowInsecure": false,
-            "fingerprint": "random"
-          },
-          "grpcSettings": {
-            "serviceName": "grpc-ru",
-            "multiMode": false
-          }
-        }
-      },
-      {
-        "tag": "ru-game-2",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "185.86.145.118",
               "port": 2053,
               "users": [
@@ -11140,37 +11020,7 @@
         }
       },
       {
-        "tag": "ru-game-3",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "159.194.229.179",
-              "port": 443,
-              "users": [
-                {
-                  "id": "110bbb92-bdb1-4970-8989-7b2c6e5a1762",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "publicKey": "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno",
-            "shortId": "00000000",
-            "serverName": "static.rutube.ru",
-            "fingerprint": "firefox",
-            "spiderX": "/"
-          }
-        }
-      },
-      {
-        "tag": "ru-game-4",
+        "tag": "ru-game-2",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -11294,7 +11144,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "smallyak.com",
+              "address": "185.86.145.118",
               "port": 2053,
               "users": [
                 {
@@ -11393,104 +11243,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "xsru1.ddnsfree.com",
-              "port": 443,
-              "users": [
-                {
-                  "id": "c90395e6-2140-47ad-a54d-9b166729d3ef",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "xsru1.ddnsfree.com",
-            "allowInsecure": false,
-            "fingerprint": "random"
-          },
-          "grpcSettings": {
-            "serviceName": "grpc-ru",
-            "multiMode": false
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom",
-        "settings": {}
-      }
-    ],
-    "routing": {
-      "domainStrategy": "AsIs",
-      "rules": [
-        {
-          "type": "field",
-          "ip": [
-            "geoip:private"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "inboundTag": [
-            "socks",
-            "http"
-          ],
-          "outboundTag": "proxy"
-        }
-      ]
-    }
-  },
-  {
-    "remarks": "XetsiwVPN · 🇷🇺 РОССИЯ — СЕРВЕР 3",
-    "log": {
-      "loglevel": "warning"
-    },
-    "dns": {
-      "servers": [
-        "1.1.1.1",
-        "8.8.8.8"
-      ]
-    },
-    "inbounds": [
-      {
-        "tag": "socks",
-        "listen": "127.0.0.1",
-        "port": 10808,
-        "protocol": "socks",
-        "settings": {
-          "auth": "noauth",
-          "udp": true
-        },
-        "sniffing": {
-          "enabled": true,
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ]
-        }
-      },
-      {
-        "tag": "http",
-        "listen": "127.0.0.1",
-        "port": 10809,
-        "protocol": "http",
-        "settings": {}
-      }
-    ],
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "185.86.145.118",
+              "address": "smallyak.com",
               "port": 2053,
               "users": [
                 {
@@ -11514,102 +11267,6 @@
             "headers": {
               "Host": "smallyak.com"
             }
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom",
-        "settings": {}
-      }
-    ],
-    "routing": {
-      "domainStrategy": "AsIs",
-      "rules": [
-        {
-          "type": "field",
-          "ip": [
-            "geoip:private"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "inboundTag": [
-            "socks",
-            "http"
-          ],
-          "outboundTag": "proxy"
-        }
-      ]
-    }
-  },
-  {
-    "remarks": "XetsiwVPN · 🇷🇺 РОССИЯ — СЕРВЕР 4",
-    "log": {
-      "loglevel": "warning"
-    },
-    "dns": {
-      "servers": [
-        "1.1.1.1",
-        "8.8.8.8"
-      ]
-    },
-    "inbounds": [
-      {
-        "tag": "socks",
-        "listen": "127.0.0.1",
-        "port": 10808,
-        "protocol": "socks",
-        "settings": {
-          "auth": "noauth",
-          "udp": true
-        },
-        "sniffing": {
-          "enabled": true,
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ]
-        }
-      },
-      {
-        "tag": "http",
-        "listen": "127.0.0.1",
-        "port": 10809,
-        "protocol": "http",
-        "settings": {}
-      }
-    ],
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "159.194.229.179",
-              "port": 443,
-              "users": [
-                {
-                  "id": "110bbb92-bdb1-4970-8989-7b2c6e5a1762",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "publicKey": "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno",
-            "shortId": "00000000",
-            "serverName": "static.rutube.ru",
-            "fingerprint": "firefox",
-            "spiderX": "/"
           }
         }
       },
@@ -11685,7 +11342,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "smallyak.com",
+              "address": "185.86.145.118",
               "port": 2053,
               "users": [
                 {
