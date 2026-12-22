@@ -349,43 +349,43 @@
       ]
     },
     "RU": {
-      "tested": 254,
+      "tested": 283,
       "country_verified": 5,
-      "wrong_country": 108,
+      "wrong_country": 104,
       "retained_old_nodes": false,
       "selected": [
         {
-          "server": "smallyak.com:2053",
-          "http_ms": 1066,
-          "jitter_ms": 104,
-          "success_rate": 1.0,
-          "exit": "RU"
-        },
-        {
           "server": "185.86.145.118:2053",
-          "http_ms": 1246,
-          "jitter_ms": 153,
+          "http_ms": 836,
+          "jitter_ms": 75,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
-          "server": "104.26.14.111:2053",
-          "http_ms": 1441,
-          "jitter_ms": 254,
+          "server": "smallyak.com:2053",
+          "http_ms": 910,
+          "jitter_ms": 13,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
           "server": "172.67.67.89:2053",
-          "http_ms": 1484,
-          "jitter_ms": 136,
+          "http_ms": 1016,
+          "jitter_ms": 3,
+          "success_rate": 1.0,
+          "exit": "RU"
+        },
+        {
+          "server": "104.26.14.111:2053",
+          "http_ms": 1016,
+          "jitter_ms": 39,
           "success_rate": 1.0,
           "exit": "RU"
         },
         {
           "server": "104.17.145.145:2053",
-          "http_ms": 1498,
-          "jitter_ms": 99,
+          "http_ms": 1052,
+          "jitter_ms": 26,
           "success_rate": 1.0,
           "exit": "RU"
         }
@@ -3114,5 +3114,6 @@
         }
       ]
     }
-  }
+  },
+  "ru_updated_utc": "2026-12-22T02:51:47Z"
 }
